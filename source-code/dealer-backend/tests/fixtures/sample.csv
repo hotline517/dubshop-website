@@ -1,0 +1,4 @@
+﻿SKU,Regular Price,Currency,Remarks
+mag-257,36400,PHP,same
+row-266,"3,150",PHP,change
+=cmd|calc,100,PHP,injection

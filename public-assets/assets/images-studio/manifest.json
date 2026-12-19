@@ -1,0 +1,5495 @@
+{
+ "generated": "2026-12-03",
+ "look": "approved sample v2 (light studio), 3 Dec 2026",
+ "method": "Approved cut-out placed at native size on a light-grey studio backdrop with soft spotlight, floor light pool, two-layer contact shadow and 24% floor reflection. Product: only tones above 80% brightness compressed (R,G,B scaled equally); nothing moved, redrawn or resized. JPEG copies; originals untouched.",
+ "images": {
+  "assets/images/mags/305Forged/305forged_00.jpg": {
+   "original": "assets/images/mags/305Forged/305forged_00.jpg",
+   "cutout": "assets/images-cutout/mags/305Forged/305forged_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/305Forged/305forged_00-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/305Forged/305forged_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 50601,
+   "productPixels": 442890
+  },
+  "assets/images/mags/305Forged/305forged_02.jpg": {
+   "original": "assets/images/mags/305Forged/305forged_02.jpg",
+   "cutout": "assets/images-cutout/mags/305Forged/305forged_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/305Forged/305forged_02-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/305Forged/305forged_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35060,
+   "productPixels": 444216
+  },
+  "assets/images/mags/305Forged/305forged_03.jpg": {
+   "original": "assets/images/mags/305Forged/305forged_03.jpg",
+   "cutout": "assets/images-cutout/mags/305Forged/305forged_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/305Forged/305forged_03-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/305Forged/305forged_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 74829,
+   "productPixels": 501972
+  },
+  "assets/images/mags/305Forged/305forged_05.jpg": {
+   "original": "assets/images/mags/305Forged/305forged_05.jpg",
+   "cutout": "assets/images-cutout/mags/305Forged/305forged_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/305Forged/305forged_05-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/305Forged/305forged_05-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 34370,
+   "productPixels": 493476
+  },
+  "assets/images/mags/AD/ad_01.jpg": {
+   "original": "assets/images/mags/AD/ad_01.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_01-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 42972,
+   "productPixels": 623200
+  },
+  "assets/images/mags/AD/ad_02.jpg": {
+   "original": "assets/images/mags/AD/ad_02.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_02-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 48722,
+   "productPixels": 622400
+  },
+  "assets/images/mags/AD/ad_03.jpg": {
+   "original": "assets/images/mags/AD/ad_03.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_03-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 20134,
+   "productPixels": 632000
+  },
+  "assets/images/mags/AD/ad_04.jpg": {
+   "original": "assets/images/mags/AD/ad_04.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_04-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 24324,
+   "productPixels": 630400
+  },
+  "assets/images/mags/AD/ad_05.jpg": {
+   "original": "assets/images/mags/AD/ad_05.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_05-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_05-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 21511,
+   "productPixels": 626400
+  },
+  "assets/images/mags/AD/ad_06.jpg": {
+   "original": "assets/images/mags/AD/ad_06.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_06-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_06-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_06-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 20125,
+   "productPixels": 624800
+  },
+  "assets/images/mags/AD/ad_07.jpg": {
+   "original": "assets/images/mags/AD/ad_07.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_07-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_07-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_07-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 84544,
+   "productPixels": 624000
+  },
+  "assets/images/mags/AD/ad_08.jpg": {
+   "original": "assets/images/mags/AD/ad_08.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_08-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_08-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_08-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 26046,
+   "productPixels": 630400
+  },
+  "assets/images/mags/AD/ad_09.jpg": {
+   "original": "assets/images/mags/AD/ad_09.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_09-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_09-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_09-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 24843,
+   "productPixels": 626400
+  },
+  "assets/images/mags/AD/ad_10.jpg": {
+   "original": "assets/images/mags/AD/ad_10.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_10-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_10-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_10-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35019,
+   "productPixels": 625600
+  },
+  "assets/images/mags/AD/ad_11.jpg": {
+   "original": "assets/images/mags/AD/ad_11.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_11-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_11-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_11-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 42369,
+   "productPixels": 620000
+  },
+  "assets/images/mags/AD/ad_12.jpg": {
+   "original": "assets/images/mags/AD/ad_12.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_12-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_12-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_12-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 41875,
+   "productPixels": 624800
+  },
+  "assets/images/mags/AD/ad_13.jpg": {
+   "original": "assets/images/mags/AD/ad_13.jpg",
+   "cutout": "assets/images-cutout/mags/AD/ad_13-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/AD/ad_13-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/AD/ad_13-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35450,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-13356-1397-bms.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-13356-1397-bms.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-13356-1397-bms-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-13356-1397-bms-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-13356-1397-bms-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 73758,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-14152-tanker-1397-sblbzf.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-14152-tanker-1397-sblbzf.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-14152-tanker-1397-sblbzf-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-14152-tanker-1397-sblbzf-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-14152-tanker-1397-sblbzf-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 30929,
+   "productPixels": 612800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-14152-tanker-1397-sblgf.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-14152-tanker-1397-sblgf.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-14152-tanker-1397-sblgf-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-14152-tanker-1397-sblgf-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-14152-tanker-1397-sblgf-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 41209,
+   "productPixels": 611200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-14152-tanker-1397-sblshsf.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-14152-tanker-1397-sblshsf.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-14152-tanker-1397-sblshsf-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-14152-tanker-1397-sblshsf-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-14152-tanker-1397-sblshsf-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 127740,
+   "productPixels": 614400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-3s1102-1397-sg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-3s1102-1397-sg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-3s1102-1397-sg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s1102-1397-sg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s1102-1397-sg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40773,
+   "productPixels": 638400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-3s1156-1397-gblp-22.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-3s1156-1397-gblp-22.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-3s1156-1397-gblp-22-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s1156-1397-gblp-22-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s1156-1397-gblp-22-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 75359,
+   "productPixels": 626400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-3s1156-1397-mf-22.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-3s1156-1397-mf-22.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-3s1156-1397-mf-22-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s1156-1397-mf-22-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s1156-1397-mf-22-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 128965,
+   "productPixels": 633600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-3s198-1143-bms-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-3s198-1143-bms-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-3s198-1143-bms-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s198-1143-bms-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s198-1143-bms-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 73169,
+   "productPixels": 626400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-3s198-1143-dg-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-3s198-1143-dg-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-3s198-1143-dg-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s198-1143-dg-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s198-1143-dg-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 85300,
+   "productPixels": 629600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-3s198-1143-sb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-3s198-1143-sb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-3s198-1143-sb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s198-1143-sb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-3s198-1143-sb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 29809,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-5005-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-5005-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-5005-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5005-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5005-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 20512,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-5006-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-5006-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-5006-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5006-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5006-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 33633,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-538412-1397-sbz-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-538412-1397-sbz-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-538412-1397-sbz-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-538412-1397-sbz-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-538412-1397-sbz-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 42725,
+   "productPixels": 619200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-53844-1397-bbl.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-53844-1397-bbl.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-53844-1397-bbl-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53844-1397-bbl-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53844-1397-bbl-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40816,
+   "productPixels": 616000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-53844-1397-ng.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-53844-1397-ng.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-53844-1397-ng-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53844-1397-ng-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53844-1397-ng-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 48447,
+   "productPixels": 612800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-53844-1397-sfm.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-53844-1397-sfm.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-53844-1397-sfm-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53844-1397-sfm-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53844-1397-sfm-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 151489,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-53846-1397-sdg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-53846-1397-sdg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-53846-1397-sdg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53846-1397-sdg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53846-1397-sdg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 51374,
+   "productPixels": 611200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-53846-1397-ss.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-53846-1397-ss.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-53846-1397-ss-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53846-1397-ss-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-53846-1397-ss-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 126895,
+   "productPixels": 614400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-5774-1397-bg-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-5774-1397-bg-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-5774-1397-bg-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5774-1397-bg-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5774-1397-bg-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40204,
+   "productPixels": 635200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-5774-frostbite-1397-smf-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-5774-frostbite-1397-smf-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-5774-frostbite-1397-smf-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5774-frostbite-1397-smf-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5774-frostbite-1397-smf-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 114034,
+   "productPixels": 622400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-5835-1397-sdbz.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-5835-1397-sdbz.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-5835-1397-sdbz-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5835-1397-sdbz-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5835-1397-sdbz-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 26945,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-5840-1143-sdbz-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-5840-1143-sdbz-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-5840-1143-sdbz-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5840-1143-sdbz-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-5840-1143-sdbz-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 27883,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-66683-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-66683-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-66683-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-66683-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-66683-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 23834,
+   "productPixels": 616000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-66683-1397-sbg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-66683-1397-sbg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-66683-1397-sbg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-66683-1397-sbg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-66683-1397-sbg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 78788,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-66683-1397-sgbl.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-66683-1397-sgbl.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-66683-1397-sgbl-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-66683-1397-sgbl-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-66683-1397-sgbl-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 47494,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-6985x-1397-bpcc-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-6985x-1397-bpcc-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-6985x-1397-bpcc-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-6985x-1397-bpcc-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-6985x-1397-bpcc-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 72449,
+   "productPixels": 635200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-70243-1397-gb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-70243-1397-gb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-70243-1397-gb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-70243-1397-gb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-70243-1397-gb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35094,
+   "productPixels": 607200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-70243-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-70243-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-70243-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-70243-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-70243-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35906,
+   "productPixels": 609600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-70243-1397-smb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-70243-1397-smb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-70243-1397-smb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-70243-1397-smb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-70243-1397-smb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 39314,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-71243-1397-bms-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-71243-1397-bms-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-71243-1397-bms-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-71243-1397-bms-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-71243-1397-bms-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 80363,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-77453-1397-gb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-77453-1397-gb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-77453-1397-gb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-77453-1397-gb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-77453-1397-gb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 30100,
+   "productPixels": 608000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-77453-1397-sbms.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-77453-1397-sbms.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-77453-1397-sbms-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-77453-1397-sbms-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-77453-1397-sbms-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 34715,
+   "productPixels": 609600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-80243-1397-bms-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-80243-1397-bms-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-80243-1397-bms-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-80243-1397-bms-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-80243-1397-bms-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 64054,
+   "productPixels": 632000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-820931-1397-gbsb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-820931-1397-gbsb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-820931-1397-gbsb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-820931-1397-gbsb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-820931-1397-gbsb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 32878,
+   "productPixels": 611200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-820931-1397-ss.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-820931-1397-ss.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-820931-1397-ss-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-820931-1397-ss-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-820931-1397-ss-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 192942,
+   "productPixels": 611200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-84243-1397-ss.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-84243-1397-ss.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-84243-1397-ss-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-84243-1397-ss-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-84243-1397-ss-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 193151,
+   "productPixels": 616000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-am626-1397-dg-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-am626-1397-dg-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-am626-1397-dg-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-am626-1397-dg-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-am626-1397-dg-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40664,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-am626-1397-dg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-am626-1397-dg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-am626-1397-dg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-am626-1397-dg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-am626-1397-dg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40670,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-az312-1397-sbpf-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-az312-1397-sbpf-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-az312-1397-sbpf-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az312-1397-sbpf-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az312-1397-sbpf-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 73639,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-az319-1143-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-az319-1143-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-az319-1143-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az319-1143-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az319-1143-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 48355,
+   "productPixels": 638400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-az319-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-az319-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-az319-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az319-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az319-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 42669,
+   "productPixels": 638400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-az320-1143-sb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-az320-1143-sb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-az320-1143-sb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az320-1143-sb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az320-1143-sb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 34447,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-az320-1397-sb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-az320-1397-sb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-az320-1397-sb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az320-1397-sb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az320-1397-sb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 36366,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-az321-1397-sb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-az321-1397-sb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-az321-1397-sb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az321-1397-sb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-az321-1397-sb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 21584,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-bm707z-1397-smf-2.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-bm707z-1397-smf-2.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-bm707z-1397-smf-2-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm707z-1397-smf-2-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm707z-1397-smf-2-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 74929,
+   "productPixels": 610400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-bm707z-1397-smf.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-bm707z-1397-smf.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-bm707z-1397-smf-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm707z-1397-smf-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm707z-1397-smf-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 74922,
+   "productPixels": 610400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-bm71-1397-dg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-bm71-1397-dg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-bm71-1397-dg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm71-1397-dg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm71-1397-dg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 64017,
+   "productPixels": 614400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-bm71-1397-m.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-bm71-1397-m.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-bm71-1397-m-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm71-1397-m-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm71-1397-m-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 87045,
+   "productPixels": 636800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-bm71-1397-mb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-bm71-1397-mb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-bm71-1397-mb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm71-1397-mb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm71-1397-mb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 49971,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-bm73z1-1397-mf.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-bm73z1-1397-mf.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-bm73z1-1397-mf-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm73z1-1397-mf-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-bm73z1-1397-mf-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 192204,
+   "productPixels": 604000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ct1066-1143-sg-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ct1066-1143-sg-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ct1066-1143-sg-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ct1066-1143-sg-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ct1066-1143-sg-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 25293,
+   "productPixels": 632000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ct1079-1397-bp-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ct1079-1397-bp-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ct1079-1397-bp-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ct1079-1397-bp-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ct1079-1397-bp-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 88955,
+   "productPixels": 638400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-d005-1397-sbm-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-d005-1397-sbm-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-d005-1397-sbm-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-d005-1397-sbm-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-d005-1397-sbm-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 52979,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-d005-1397-sbmrs-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-d005-1397-sbmrs-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-d005-1397-sbmrs-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-d005-1397-sbmrs-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-d005-1397-sbmrs-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 48302,
+   "productPixels": 626400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-d007-1397-sbms-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-d007-1397-sbms-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-d007-1397-sbms-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-d007-1397-sbms-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-d007-1397-sbms-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 66549,
+   "productPixels": 625600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-f20q501-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-f20q501-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-f20q501-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f20q501-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f20q501-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 17292,
+   "productPixels": 622400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-f22218-1397-sb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-f22218-1397-sb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-f22218-1397-sb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22218-1397-sb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22218-1397-sb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 53053,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-f22218-1397-sdbz-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-f22218-1397-sdbz-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-f22218-1397-sdbz-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22218-1397-sdbz-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22218-1397-sdbz-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 53587,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-f22318-1143-gbms-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-f22318-1143-gbms-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-f22318-1143-gbms-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22318-1143-gbms-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22318-1143-gbms-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 45215,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-f22318-1397-gbms-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-f22318-1397-gbms-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-f22318-1397-gbms-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22318-1397-gbms-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22318-1397-gbms-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 38450,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-f22318-1397-sdbz-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-f22318-1397-sdbz-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-f22318-1397-sdbz-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22318-1397-sdbz-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22318-1397-sdbz-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40806,
+   "productPixels": 619200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-f22318-1397-sdg-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-f22318-1397-sdg-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-f22318-1397-sdg-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22318-1397-sdg-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-f22318-1397-sdg-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35199,
+   "productPixels": 619200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-fbx027-1397-tgb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-fbx027-1397-tgb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-fbx027-1397-tgb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx027-1397-tgb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx027-1397-tgb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 76753,
+   "productPixels": 638400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-fbx028-1143-hb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-fbx028-1143-hb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-fbx028-1143-hb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx028-1143-hb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx028-1143-hb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 38462,
+   "productPixels": 631200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-fbx059-1397-gb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-fbx059-1397-gb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-fbx059-1397-gb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx059-1397-gb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx059-1397-gb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 58780,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-fbx059-1397-nb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-fbx059-1397-nb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-fbx059-1397-nb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx059-1397-nb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx059-1397-nb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 63195,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-fbx388-strata-1397-gb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-fbx388-strata-1397-gb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-fbx388-strata-1397-gb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx388-strata-1397-gb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-fbx388-strata-1397-gb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 69831,
+   "productPixels": 622400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ff116-1397-sb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ff116-1397-sb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ff116-1397-sb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff116-1397-sb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff116-1397-sb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 34613,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ff117-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ff117-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ff117-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff117-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff117-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 33858,
+   "productPixels": 636000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ff117-1397-sdg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ff117-1397-sdg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ff117-1397-sdg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff117-1397-sdg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff117-1397-sdg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 23760,
+   "productPixels": 638400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ff120-1397-sb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ff120-1397-sb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ff120-1397-sb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff120-1397-sb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff120-1397-sb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 28822,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ff120-1397-sdg-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ff120-1397-sdg-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ff120-1397-sdg-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff120-1397-sdg-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff120-1397-sdg-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 54702,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ff121-1397-bmf.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ff121-1397-bmf.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ff121-1397-bmf-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff121-1397-bmf-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff121-1397-bmf-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 27951,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ff121-1397-dbz.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ff121-1397-dbz.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ff121-1397-dbz-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff121-1397-dbz-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff121-1397-dbz-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 47188,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ff121-1397-dg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ff121-1397-dg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ff121-1397-dg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff121-1397-dg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff121-1397-dg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 58811,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-ff121-1397-hb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-ff121-1397-hb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-ff121-1397-hb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff121-1397-hb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-ff121-1397-hb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 151860,
+   "productPixels": 635200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-g234x-1143-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-g234x-1143-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-g234x-1143-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g234x-1143-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g234x-1143-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 31062,
+   "productPixels": 622400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-g235x-1397-ss.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-g235x-1397-ss.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-g235x-1397-ss-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g235x-1397-ss-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g235x-1397-ss-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 167369,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-g236x-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-g236x-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-g236x-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g236x-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g236x-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 37726,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-g236x-1397-sdg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-g236x-1397-sdg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-g236x-1397-sdg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g236x-1397-sdg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g236x-1397-sdg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 49951,
+   "productPixels": 619200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-g236x-1397-ss.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-g236x-1397-ss.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-g236x-1397-ss-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g236x-1397-ss-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-g236x-1397-ss-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 190090,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-gbm71-1397-dg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-gbm71-1397-dg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-gbm71-1397-dg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gbm71-1397-dg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gbm71-1397-dg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 37830,
+   "productPixels": 616000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-gbm71-1397-mb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-gbm71-1397-mb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-gbm71-1397-mb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gbm71-1397-mb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gbm71-1397-mb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35429,
+   "productPixels": 619200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-gr6-1143-hb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-gr6-1143-hb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-gr6-1143-hb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1143-hb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1143-hb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 43322,
+   "productPixels": 633600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-gr6-1143-mbgb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-gr6-1143-mbgb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-gr6-1143-mbgb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1143-mbgb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1143-mbgb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 23297,
+   "productPixels": 608000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-gr6-1143-mp.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-gr6-1143-mp.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-gr6-1143-mp-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1143-mp-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1143-mp-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 230030,
+   "productPixels": 617600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-gr6-1397-bvc-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-gr6-1397-bvc-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-gr6-1397-bvc-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1397-bvc-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1397-bvc-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 72504,
+   "productPixels": 616000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-gr6-1397-hb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-gr6-1397-hb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-gr6-1397-hb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1397-hb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1397-hb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35422,
+   "productPixels": 626400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-gr6-1397-mbgb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-gr6-1397-mbgb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-gr6-1397-mbgb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1397-mbgb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1397-mbgb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 30772,
+   "productPixels": 608000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-gr6-1397-mp.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-gr6-1397-mp.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-gr6-1397-mp-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1397-mp-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-gr6-1397-mp-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 158619,
+   "productPixels": 614400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-jtbm1-1143-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-jtbm1-1143-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-jtbm1-1143-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-jtbm1-1143-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-jtbm1-1143-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 38597,
+   "productPixels": 612800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-jtbm3-1143-bm-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-jtbm3-1143-bm-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-jtbm3-1143-bm-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-jtbm3-1143-bm-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-jtbm3-1143-bm-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 31994,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-kf926-1143-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-kf926-1143-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-kf926-1143-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-kf926-1143-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-kf926-1143-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 31185,
+   "productPixels": 638400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-m73-1397-smf.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-m73-1397-smf.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-m73-1397-smf-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-m73-1397-smf-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-m73-1397-smf-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 63819,
+   "productPixels": 612000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-madness-1143-gb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-madness-1143-gb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-madness-1143-gb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-madness-1143-gb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-madness-1143-gb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 25195,
+   "productPixels": 627200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-madness-1143-smf-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-madness-1143-smf-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-madness-1143-smf-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-madness-1143-smf-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-madness-1143-smf-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 77927,
+   "productPixels": 624800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-madness-1397-gmfsbl-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-madness-1397-gmfsbl-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-madness-1397-gmfsbl-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-madness-1397-gmfsbl-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-madness-1397-gmfsbl-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 36531,
+   "productPixels": 619200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-madness-1397-smf-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-madness-1397-smf-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-madness-1397-smf-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-madness-1397-smf-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-madness-1397-smf-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 63853,
+   "productPixels": 622400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-n2403-1397-sfmcc.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-n2403-1397-sfmcc.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-n2403-1397-sfmcc-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-n2403-1397-sfmcc-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-n2403-1397-sfmcc-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 73059,
+   "productPixels": 612800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-n2409-1397-sfmcc.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-n2409-1397-sfmcc.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-n2409-1397-sfmcc-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-n2409-1397-sfmcc-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-n2409-1397-sfmcc-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 68064,
+   "productPixels": 614400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-n2412-1397-gb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-n2412-1397-gb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-n2412-1397-gb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-n2412-1397-gb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-n2412-1397-gb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 24843,
+   "productPixels": 619200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-n2412-1397-sm-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-n2412-1397-sm-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-n2412-1397-sm-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-n2412-1397-sm-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-n2412-1397-sm-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 88084,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr0246-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr0246-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr0246-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr0246-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr0246-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 36676,
+   "productPixels": 612000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr102-1143-gb-22.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr102-1143-gb-22.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr102-1143-gb-22-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-1143-gb-22-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-1143-gb-22-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 74231,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr102-1143-hs-22.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr102-1143-hs-22.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr102-1143-hs-22-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-1143-hs-22-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-1143-hs-22-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 129420,
+   "productPixels": 633600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr102-1397-hb-22.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr102-1397-hb-22.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr102-1397-hb-22-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-1397-hb-22-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-1397-hb-22-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 77056,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr102-1397-hs-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr102-1397-hs-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr102-1397-hs-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-1397-hs-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-1397-hs-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 129198,
+   "productPixels": 633600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr102-150-gb-22.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr102-150-gb-22.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr102-150-gb-22-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-150-gb-22-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr102-150-gb-22-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 39292,
+   "productPixels": 629600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr108-1397-bp-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr108-1397-bp-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr108-1397-bp-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr108-1397-bp-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr108-1397-bp-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 24691,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr110-1397-hb-22.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr110-1397-hb-22.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr110-1397-hb-22-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr110-1397-hb-22-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr110-1397-hb-22-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 69875,
+   "productPixels": 623200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr111-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr111-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr111-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr111-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr111-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 38141,
+   "productPixels": 620000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr113-1397-sb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr113-1397-sb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr113-1397-sb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr113-1397-sb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr113-1397-sb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 26955,
+   "productPixels": 636800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr114-1143-sb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr114-1143-sb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr114-1143-sb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1143-sb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1143-sb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 24491,
+   "productPixels": 632000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr114-1397-sb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 24270,
+   "productPixels": 632000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr114-1397-sb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 26611,
+   "productPixels": 632800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sbgf-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sbgf-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr114-1397-sbgf-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sbgf-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sbgf-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 28381,
+   "productPixels": 635200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sbpg-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sbpg-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr114-1397-sbpg-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sbpg-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sbpg-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 60825,
+   "productPixels": 636000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sbpg-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr114-1397-sbpg-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr114-1397-sbpg-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sbpg-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr114-1397-sbpg-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 56760,
+   "productPixels": 635200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr115-1143-sb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr115-1143-sb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr115-1143-sb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr115-1143-sb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr115-1143-sb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 20074,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr115-1397-bp-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr115-1397-bp-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr115-1397-bp-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr115-1397-bp-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr115-1397-bp-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 33301,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr115-1397-sb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr115-1397-sb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr115-1397-sb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr115-1397-sb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr115-1397-sb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 32813,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr115-1397-sbpg-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr115-1397-sbpg-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr115-1397-sbpg-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr115-1397-sbpg-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr115-1397-sbpg-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 47662,
+   "productPixels": 619200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-sr6100-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-sr6100-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-sr6100-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr6100-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-sr6100-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 30913,
+   "productPixels": 611200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff119-1397-dsb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff119-1397-dsb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff119-1397-dsb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff119-1397-dsb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff119-1397-dsb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 41222,
+   "productPixels": 631200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff119-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff119-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff119-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff119-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff119-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 47888,
+   "productPixels": 629600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff119-1397-sg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff119-1397-sg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff119-1397-sg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff119-1397-sg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff119-1397-sg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 37568,
+   "productPixels": 629600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff122-1397-bvc.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff122-1397-bvc.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff122-1397-bvc-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff122-1397-bvc-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff122-1397-bvc-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 67402,
+   "productPixels": 616000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff123-1397-gb-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff123-1397-gb-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff123-1397-gb-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff123-1397-gb-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff123-1397-gb-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 79726,
+   "productPixels": 636000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff123-1397-sbmf-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff123-1397-sbmf-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff123-1397-sbmf-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff123-1397-sbmf-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff123-1397-sbmf-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 177598,
+   "productPixels": 638400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff123-1397-smf-20.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff123-1397-smf-20.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff123-1397-smf-20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff123-1397-smf-20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff123-1397-smf-20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 181844,
+   "productPixels": 633600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff124-1143-gbpm-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff124-1143-gbpm-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff124-1143-gbpm-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1143-gbpm-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1143-gbpm-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 102650,
+   "productPixels": 624800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff124-1143-gbsrlw-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff124-1143-gbsrlw-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff124-1143-gbsrlw-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1143-gbsrlw-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1143-gbsrlw-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 37259,
+   "productPixels": 609600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff124-1143-rwbb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff124-1143-rwbb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff124-1143-rwbb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1143-rwbb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1143-rwbb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 36827,
+   "productPixels": 612800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff124-1397-b-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff124-1397-b-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff124-1397-b-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-b-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-b-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 20294,
+   "productPixels": 620800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff124-1397-gb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff124-1397-gb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff124-1397-gb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-gb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-gb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 76331,
+   "productPixels": 626400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff124-1397-gbsrlw-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff124-1397-gbsrlw-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff124-1397-gbsrlw-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-gbsrlw-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-gbsrlw-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 39540,
+   "productPixels": 609600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff124-1397-rwbb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff124-1397-rwbb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff124-1397-rwbb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-rwbb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-rwbb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 39332,
+   "productPixels": 611200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff124-1397-smf-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff124-1397-smf-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff124-1397-smf-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-smf-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff124-1397-smf-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 123288,
+   "productPixels": 624000
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff125-1397-dg-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff125-1397-dg-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff125-1397-dg-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff125-1397-dg-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff125-1397-dg-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 42793,
+   "productPixels": 630400
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff125-1397-sb-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff125-1397-sb-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff125-1397-sb-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff125-1397-sb-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff125-1397-sb-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40202,
+   "productPixels": 619200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-srff125-1397-smf-18.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-srff125-1397-smf-18.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-srff125-1397-smf-18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff125-1397-smf-18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-srff125-1397-smf-18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 110051,
+   "productPixels": 628800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-tokio-1397-hb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-tokio-1397-hb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-tokio-1397-hb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-tokio-1397-hb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-tokio-1397-hb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 28565,
+   "productPixels": 609600
+  },
+  "assets/images/mags/BlackMamba/blackmamba-tokio-1397-sb.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-tokio-1397-sb.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-tokio-1397-sb-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-tokio-1397-sb-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-tokio-1397-sb-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 23069,
+   "productPixels": 611200
+  },
+  "assets/images/mags/BlackMamba/blackmamba-tokio-1397-sfmf.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-tokio-1397-sfmf.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-tokio-1397-sfmf-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-tokio-1397-sfmf-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-tokio-1397-sfmf-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 129860,
+   "productPixels": 612800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-tokio-1397-sg.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-tokio-1397-sg.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-tokio-1397-sg-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-tokio-1397-sg-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-tokio-1397-sg-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 45399,
+   "productPixels": 612800
+  },
+  "assets/images/mags/BlackMamba/blackmamba-yc7825-1397-smf-24.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba-yc7825-1397-smf-24.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba-yc7825-1397-smf-24-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-yc7825-1397-smf-24-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba-yc7825-1397-smf-24-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 61205,
+   "productPixels": 640000
+  },
+  "assets/images/mags/BlackMamba/blackmamba_00.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_00.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_00-lg.jpg",
+    "w": 980,
+    "h": 980
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 38876,
+   "productPixels": 324310
+  },
+  "assets/images/mags/BlackMamba/blackmamba_01.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_01.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_01-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 72196,
+   "productPixels": 338122
+  },
+  "assets/images/mags/BlackMamba/blackmamba_02.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_02.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_02-lg.jpg",
+    "w": 985,
+    "h": 985
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 36019,
+   "productPixels": 325428
+  },
+  "assets/images/mags/BlackMamba/blackmamba_03.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_03.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_03-lg.jpg",
+    "w": 985,
+    "h": 985
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 41622,
+   "productPixels": 328890
+  },
+  "assets/images/mags/BlackMamba/blackmamba_05.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_05.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_05-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_05-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 21797,
+   "productPixels": 349137
+  },
+  "assets/images/mags/BlackMamba/blackmamba_06.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_06.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_06-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_06-lg.jpg",
+    "w": 988,
+    "h": 988
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_06-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 16374,
+   "productPixels": 334083
+  },
+  "assets/images/mags/BlackMamba/blackmamba_07.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_07.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_07-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_07-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_07-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 13932,
+   "productPixels": 346222
+  },
+  "assets/images/mags/BlackMamba/blackmamba_08.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_08.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_08-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_08-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_08-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 41587,
+   "productPixels": 344520
+  },
+  "assets/images/mags/BlackMamba/blackmamba_09.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_09.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_09-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_09-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_09-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 23278,
+   "productPixels": 340956
+  },
+  "assets/images/mags/BlackMamba/blackmamba_10.jpg": {
+   "original": "assets/images/mags/BlackMamba/blackmamba_10.jpg",
+   "cutout": "assets/images-cutout/mags/BlackMamba/blackmamba_10-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_10-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/BlackMamba/blackmamba_10-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 36918,
+   "productPixels": 342738
+  },
+  "assets/images/mags/Kalon/kalon_00.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_00.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_00-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 26131,
+   "productPixels": 468538
+  },
+  "assets/images/mags/Kalon/kalon_01.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_01.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_01-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 28058,
+   "productPixels": 634400
+  },
+  "assets/images/mags/Kalon/kalon_02.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_02.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_02-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 47671,
+   "productPixels": 637600
+  },
+  "assets/images/mags/Kalon/kalon_03.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_03.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_03-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 41459,
+   "productPixels": 636000
+  },
+  "assets/images/mags/Kalon/kalon_04.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_04.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_04-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 30331,
+   "productPixels": 638400
+  },
+  "assets/images/mags/Kalon/kalon_05.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_05.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_05-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_05-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 45758,
+   "productPixels": 638400
+  },
+  "assets/images/mags/Kalon/kalon_06.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_06.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_06-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_06-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_06-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 28832,
+   "productPixels": 636800
+  },
+  "assets/images/mags/Kalon/kalon_07.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_07.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_07-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_07-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_07-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 34827,
+   "productPixels": 636800
+  },
+  "assets/images/mags/Kalon/kalon_08.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_08.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_08-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_08-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_08-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 38963,
+   "productPixels": 630400
+  },
+  "assets/images/mags/Kalon/kalon_09.jpg": {
+   "original": "assets/images/mags/Kalon/kalon_09.jpg",
+   "cutout": "assets/images-cutout/mags/Kalon/kalon_09-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Kalon/kalon_09-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Kalon/kalon_09-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 25303,
+   "productPixels": 637600
+  },
+  "assets/images/mags/OnSale/onsale_00.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_00.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_00-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 112896,
+   "productPixels": 487846
+  },
+  "assets/images/mags/OnSale/onsale_01.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_01.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_01-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 69879,
+   "productPixels": 478860
+  },
+  "assets/images/mags/OnSale/onsale_02.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_02.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_02-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 33150,
+   "productPixels": 495495
+  },
+  "assets/images/mags/OnSale/onsale_03.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_03.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_03-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 23964,
+   "productPixels": 496164
+  },
+  "assets/images/mags/OnSale/onsale_04.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_04.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_04-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 32446,
+   "productPixels": 488537
+  },
+  "assets/images/mags/OnSale/onsale_05.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_05.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_05-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_05-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 45118,
+   "productPixels": 493416
+  },
+  "assets/images/mags/OnSale/onsale_06.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_06.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_06-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_06-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_06-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 61970,
+   "productPixels": 483700
+  },
+  "assets/images/mags/OnSale/onsale_07.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_07.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_07-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_07-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_07-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 48722,
+   "productPixels": 622400
+  },
+  "assets/images/mags/OnSale/onsale_08.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_08.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_08-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_08-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_08-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 17592,
+   "productPixels": 494065
+  },
+  "assets/images/mags/OnSale/onsale_09.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_09.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_09-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_09-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_09-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 15168,
+   "productPixels": 492723
+  },
+  "assets/images/mags/OnSale/onsale_10.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_10.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_10-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_10-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_10-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 15883,
+   "productPixels": 492723
+  },
+  "assets/images/mags/OnSale/onsale_11.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_11.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_11-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_11-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_11-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35450,
+   "productPixels": 617600
+  },
+  "assets/images/mags/OnSale/onsale_12.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_12.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_12-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_12-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_12-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 16068,
+   "productPixels": 478170
+  },
+  "assets/images/mags/OnSale/onsale_13.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_13.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_13-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_13-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_13-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 26219,
+   "productPixels": 494065
+  },
+  "assets/images/mags/OnSale/onsale_14.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_14.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_14-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_14-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_14-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 86397,
+   "productPixels": 482310
+  },
+  "assets/images/mags/OnSale/onsale_15.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_15.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_15-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_15-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_15-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 69551,
+   "productPixels": 464352
+  },
+  "assets/images/mags/OnSale/onsale_16.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_16.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_16-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_16-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_16-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 46729,
+   "productPixels": 466453
+  },
+  "assets/images/mags/OnSale/onsale_17.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_17.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_17-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_17-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_17-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 92591,
+   "productPixels": 487155
+  },
+  "assets/images/mags/OnSale/onsale_18.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_18.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_18-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_18-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_18-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 39289,
+   "productPixels": 461016
+  },
+  "assets/images/mags/OnSale/onsale_19.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_19.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_19-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_19-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_19-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 84544,
+   "productPixels": 624000
+  },
+  "assets/images/mags/OnSale/onsale_20.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_20.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_20-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_20-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_20-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 41875,
+   "productPixels": 624800
+  },
+  "assets/images/mags/OnSale/onsale_21.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_21.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_21-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_21-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_21-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 21511,
+   "productPixels": 626400
+  },
+  "assets/images/mags/OnSale/onsale_22.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_22.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_22-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_22-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_22-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 20125,
+   "productPixels": 624800
+  },
+  "assets/images/mags/OnSale/onsale_23.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_23.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_23-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_23-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_23-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 24843,
+   "productPixels": 626400
+  },
+  "assets/images/mags/OnSale/onsale_24.jpg": {
+   "original": "assets/images/mags/OnSale/onsale_24.jpg",
+   "cutout": "assets/images-cutout/mags/OnSale/onsale_24-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/OnSale/onsale_24-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/OnSale/onsale_24-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 35019,
+   "productPixels": 625600
+  },
+  "assets/images/mags/Raffa/raffa_01.jpg": {
+   "original": "assets/images/mags/Raffa/raffa_01.jpg",
+   "cutout": "assets/images-cutout/mags/Raffa/raffa_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Raffa/raffa_01-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Raffa/raffa_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 34438,
+   "productPixels": 637600
+  },
+  "assets/images/mags/Raffa/raffa_02.jpg": {
+   "original": "assets/images/mags/Raffa/raffa_02.jpg",
+   "cutout": "assets/images-cutout/mags/Raffa/raffa_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Raffa/raffa_02-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Raffa/raffa_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 144402,
+   "productPixels": 627200
+  },
+  "assets/images/mags/Raffa/raffa_03.jpg": {
+   "original": "assets/images/mags/Raffa/raffa_03.jpg",
+   "cutout": "assets/images-cutout/mags/Raffa/raffa_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Raffa/raffa_03-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Raffa/raffa_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 93027,
+   "productPixels": 638400
+  },
+  "assets/images/mags/Raffa/raffa_04.jpg": {
+   "original": "assets/images/mags/Raffa/raffa_04.jpg",
+   "cutout": "assets/images-cutout/mags/Raffa/raffa_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/Raffa/raffa_04-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/Raffa/raffa_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 54681,
+   "productPixels": 622400
+  },
+  "assets/images/mags/RepWheels/repwheels_00.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_00.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_00-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 28054,
+   "productPixels": 426384
+  },
+  "assets/images/mags/RepWheels/repwheels_01.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_01.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_01-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 16473,
+   "productPixels": 429009
+  },
+  "assets/images/mags/RepWheels/repwheels_02.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_02.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_02-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 18316,
+   "productPixels": 443531
+  },
+  "assets/images/mags/RepWheels/repwheels_03.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_03.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_03-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 72504,
+   "productPixels": 498986
+  },
+  "assets/images/mags/RepWheels/repwheels_04.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_04.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_04-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 58643,
+   "productPixels": 417920
+  },
+  "assets/images/mags/RepWheels/repwheels_05.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_05.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_05-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_05-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 25961,
+   "productPixels": 463038
+  },
+  "assets/images/mags/RepWheels/repwheels_06.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_06.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_06-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_06-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_06-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 74562,
+   "productPixels": 419823
+  },
+  "assets/images/mags/RepWheels/repwheels_08.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_08.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_08-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_08-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_08-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 24474,
+   "productPixels": 423040
+  },
+  "assets/images/mags/RepWheels/repwheels_09.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_09.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_09-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_09-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_09-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 51159,
+   "productPixels": 484247
+  },
+  "assets/images/mags/RepWheels/repwheels_10.jpg": {
+   "original": "assets/images/mags/RepWheels/repwheels_10.jpg",
+   "cutout": "assets/images-cutout/mags/RepWheels/repwheels_10-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_10-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/RepWheels/repwheels_10-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 16058,
+   "productPixels": 472446
+  },
+  "assets/images/mags/TSR/tsr09-01-black-lip-polish-17x7.5-8x100-114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr09-01-black-lip-polish-17x7.5-8x100-114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr09-01-black-lip-polish-17x7.5-8x100-114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr09-01-black-lip-polish-17x7.5-8x100-114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr09-01-black-lip-polish-17x7.5-8x100-114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 107114,
+   "productPixels": 633600
+  },
+  "assets/images/mags/TSR/tsr09-02-hyper-silver-17x7.5-8x100-114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr09-02-hyper-silver-17x7.5-8x100-114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr09-02-hyper-silver-17x7.5-8x100-114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr09-02-hyper-silver-17x7.5-8x100-114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr09-02-hyper-silver-17x7.5-8x100-114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 142139,
+   "productPixels": 633600
+  },
+  "assets/images/mags/TSR/tsr09-03-black-lip-polish-17x7.5-5x114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr09-03-black-lip-polish-17x7.5-5x114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr09-03-black-lip-polish-17x7.5-5x114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr09-03-black-lip-polish-17x7.5-5x114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr09-03-black-lip-polish-17x7.5-5x114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 105580,
+   "productPixels": 632000
+  },
+  "assets/images/mags/TSR/tsr09-04-hyper-silver-17x7.5-5x114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr09-04-hyper-silver-17x7.5-5x114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr09-04-hyper-silver-17x7.5-5x114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr09-04-hyper-silver-17x7.5-5x114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr09-04-hyper-silver-17x7.5-5x114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 136055,
+   "productPixels": 628800
+  },
+  "assets/images/mags/TSR/tsr100-01-1051-bronze-machined.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-01-1051-bronze-machined.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-01-1051-bronze-machined-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-01-1051-bronze-machined-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-01-1051-bronze-machined-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 99934,
+   "productPixels": 612000
+  },
+  "assets/images/mags/TSR/tsr100-02-259-bronze-machined.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-02-259-bronze-machined.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-02-259-bronze-machined-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-02-259-bronze-machined-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-02-259-bronze-machined-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 76534,
+   "productPixels": 624000
+  },
+  "assets/images/mags/TSR/tsr100-03-advan-hyper-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-03-advan-hyper-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-03-advan-hyper-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-03-advan-hyper-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-03-advan-hyper-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 113727,
+   "productPixels": 622400
+  },
+  "assets/images/mags/TSR/tsr100-04-ctw-typec-bronze.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-04-ctw-typec-bronze.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-04-ctw-typec-bronze-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-04-ctw-typec-bronze-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-04-ctw-typec-bronze-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 64854,
+   "productPixels": 618400
+  },
+  "assets/images/mags/TSR/tsr100-05-ctw-typec-silver.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-05-ctw-typec-silver.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-05-ctw-typec-silver-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-05-ctw-typec-silver-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-05-ctw-typec-silver-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 86663,
+   "productPixels": 636800
+  },
+  "assets/images/mags/TSR/tsr100-06-ctw-typec-gunmetal-silver.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-06-ctw-typec-gunmetal-silver.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-06-ctw-typec-gunmetal-silver-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-06-ctw-typec-gunmetal-silver-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-06-ctw-typec-gunmetal-silver-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 181966,
+   "productPixels": 638400
+  },
+  "assets/images/mags/TSR/tsr100-07-ctwgt-gunmetal-silver.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-07-ctwgt-gunmetal-silver.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-07-ctwgt-gunmetal-silver-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-07-ctwgt-gunmetal-silver-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-07-ctwgt-gunmetal-silver-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 123036,
+   "productPixels": 626400
+  },
+  "assets/images/mags/TSR/tsr100-08-ctwgt-hyper-black-lip.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-08-ctwgt-hyper-black-lip.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-08-ctwgt-hyper-black-lip-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-08-ctwgt-hyper-black-lip-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-08-ctwgt-hyper-black-lip-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 105403,
+   "productPixels": 636800
+  },
+  "assets/images/mags/TSR/tsr100-09-ctwgt-satin-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-09-ctwgt-satin-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-09-ctwgt-satin-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-09-ctwgt-satin-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-09-ctwgt-satin-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 82922,
+   "productPixels": 629600
+  },
+  "assets/images/mags/TSR/tsr100-10-dx007-bronze-machined.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-10-dx007-bronze-machined.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-10-dx007-bronze-machined-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-10-dx007-bronze-machined-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-10-dx007-bronze-machined-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 84573,
+   "productPixels": 620800
+  },
+  "assets/images/mags/TSR/tsr100-11-dx007-dark-gray.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-11-dx007-dark-gray.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-11-dx007-dark-gray-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-11-dx007-dark-gray-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-11-dx007-dark-gray-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 77697,
+   "productPixels": 620000
+  },
+  "assets/images/mags/TSR/tsr100-12-dx137-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-12-dx137-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-12-dx137-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-12-dx137-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-12-dx137-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 72395,
+   "productPixels": 620000
+  },
+  "assets/images/mags/TSR/tsr100-13-dx137-gray.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-13-dx137-gray.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-13-dx137-gray-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-13-dx137-gray-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-13-dx137-gray-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 106327,
+   "productPixels": 620800
+  },
+  "assets/images/mags/TSR/tsr100-14-dx376-dark-gray.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-14-dx376-dark-gray.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-14-dx376-dark-gray-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-14-dx376-dark-gray-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-14-dx376-dark-gray-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 81740,
+   "productPixels": 624000
+  },
+  "assets/images/mags/TSR/tsr100-15-fbx014-spoon-matte-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-15-fbx014-spoon-matte-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-15-fbx014-spoon-matte-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-15-fbx014-spoon-matte-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-15-fbx014-spoon-matte-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 70350,
+   "productPixels": 620000
+  },
+  "assets/images/mags/TSR/tsr100-16-fbx014-spoon-white.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-16-fbx014-spoon-white.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-16-fbx014-spoon-white-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-16-fbx014-spoon-white-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-16-fbx014-spoon-white-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 229030,
+   "productPixels": 616800
+  },
+  "assets/images/mags/TSR/tsr100-17-fbx019-ce28-bronze.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-17-fbx019-ce28-bronze.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-17-fbx019-ce28-bronze-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-17-fbx019-ce28-bronze-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-17-fbx019-ce28-bronze-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 39202,
+   "productPixels": 616800
+  },
+  "assets/images/mags/TSR/tsr100-18-fbx019-ce28-gunmetal-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-18-fbx019-ce28-gunmetal-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-18-fbx019-ce28-gunmetal-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-18-fbx019-ce28-gunmetal-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-18-fbx019-ce28-gunmetal-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 81615,
+   "productPixels": 616800
+  },
+  "assets/images/mags/TSR/tsr100-19-fbx022-rpf1-gunmetal-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-19-fbx022-rpf1-gunmetal-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-19-fbx022-rpf1-gunmetal-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-19-fbx022-rpf1-gunmetal-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-19-fbx022-rpf1-gunmetal-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 79474,
+   "productPixels": 616800
+  },
+  "assets/images/mags/TSR/tsr100-20-fbx022-rpf1-silver.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-20-fbx022-rpf1-silver.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-20-fbx022-rpf1-silver-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-20-fbx022-rpf1-silver-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-20-fbx022-rpf1-silver-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 197929,
+   "productPixels": 618400
+  },
+  "assets/images/mags/TSR/tsr100-21-tc105x-bronze.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-21-tc105x-bronze.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-21-tc105x-bronze-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-21-tc105x-bronze-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-21-tc105x-bronze-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 31090,
+   "productPixels": 620000
+  },
+  "assets/images/mags/TSR/tsr100-22-tc105x-gunmetal.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-22-tc105x-gunmetal.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-22-tc105x-gunmetal-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-22-tc105x-gunmetal-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-22-tc105x-gunmetal-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 71154,
+   "productPixels": 630400
+  },
+  "assets/images/mags/TSR/tsr100-23-tc105x-satin-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-23-tc105x-satin-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-23-tc105x-satin-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-23-tc105x-satin-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-23-tc105x-satin-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 24783,
+   "productPixels": 625600
+  },
+  "assets/images/mags/TSR/tsr100-24-te37-gunmetal-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-24-te37-gunmetal-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-24-te37-gunmetal-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-24-te37-gunmetal-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-24-te37-gunmetal-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40476,
+   "productPixels": 622400
+  },
+  "assets/images/mags/TSR/tsr100-25-ts04-satin-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-25-ts04-satin-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-25-ts04-satin-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-25-ts04-satin-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-25-ts04-satin-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 36566,
+   "productPixels": 640000
+  },
+  "assets/images/mags/TSR/tsr100-26-ts04-satin-dark-bronze.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-26-ts04-satin-dark-bronze.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-26-ts04-satin-dark-bronze-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-26-ts04-satin-dark-bronze-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-26-ts04-satin-dark-bronze-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 85664,
+   "productPixels": 640000
+  },
+  "assets/images/mags/TSR/tsr100-27-ts08-satin-dark-gray.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-27-ts08-satin-dark-gray.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-27-ts08-satin-dark-gray-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-27-ts08-satin-dark-gray-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-27-ts08-satin-dark-gray-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 96544,
+   "productPixels": 612000
+  },
+  "assets/images/mags/TSR/tsr100-28-tsr15-matte-gray.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-28-tsr15-matte-gray.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-28-tsr15-matte-gray-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-28-tsr15-matte-gray-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-28-tsr15-matte-gray-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 77445,
+   "productPixels": 624000
+  },
+  "assets/images/mags/TSR/tsr100-29-tsr13-matte-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-29-tsr13-matte-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-29-tsr13-matte-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-29-tsr13-matte-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-29-tsr13-matte-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 86924,
+   "productPixels": 624000
+  },
+  "assets/images/mags/TSR/tsr100-30-tsr15-matte-dark-gray.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-30-tsr15-matte-dark-gray.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-30-tsr15-matte-dark-gray-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-30-tsr15-matte-dark-gray-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-30-tsr15-matte-dark-gray-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 69046,
+   "productPixels": 624800
+  },
+  "assets/images/mags/TSR/tsr100-31-tsr17-dark-bronze.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-31-tsr17-dark-bronze.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-31-tsr17-dark-bronze-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-31-tsr17-dark-bronze-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-31-tsr17-dark-bronze-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 26941,
+   "productPixels": 624800
+  },
+  "assets/images/mags/TSR/tsr100-32-tsr17-dark-gray.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-32-tsr17-dark-gray.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-32-tsr17-dark-gray-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-32-tsr17-dark-gray-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-32-tsr17-dark-gray-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 29621,
+   "productPixels": 621600
+  },
+  "assets/images/mags/TSR/tsr100-33-tsr17-gloss-gunmetal.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-33-tsr17-gloss-gunmetal.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-33-tsr17-gloss-gunmetal-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-33-tsr17-gloss-gunmetal-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-33-tsr17-gloss-gunmetal-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 28563,
+   "productPixels": 624000
+  },
+  "assets/images/mags/TSR/tsr100-34-typec-satin-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-34-typec-satin-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-34-typec-satin-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-34-typec-satin-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-34-typec-satin-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 71258,
+   "productPixels": 617600
+  },
+  "assets/images/mags/TSR/tsr100-35-sanfo-satin-dark-bronze-17x7.5-4x100.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-35-sanfo-satin-dark-bronze-17x7.5-4x100.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-35-sanfo-satin-dark-bronze-17x7.5-4x100-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-35-sanfo-satin-dark-bronze-17x7.5-4x100-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-35-sanfo-satin-dark-bronze-17x7.5-4x100-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 93004,
+   "productPixels": 615200
+  },
+  "assets/images/mags/TSR/tsr100-36-sanfo-satin-dark-gunmetal-17x7.5-4x100.jpg": {
+   "original": "assets/images/mags/TSR/tsr100-36-sanfo-satin-dark-gunmetal-17x7.5-4x100.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr100-36-sanfo-satin-dark-gunmetal-17x7.5-4x100-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr100-36-sanfo-satin-dark-gunmetal-17x7.5-4x100-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr100-36-sanfo-satin-dark-gunmetal-17x7.5-4x100-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 56133,
+   "productPixels": 620800
+  },
+  "assets/images/mags/TSR/tsr1143-01-advan-hyper-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-01-advan-hyper-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-01-advan-hyper-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-01-advan-hyper-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-01-advan-hyper-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 113727,
+   "productPixels": 622400
+  },
+  "assets/images/mags/TSR/tsr1143-02-ctwgt-gunmetal-silver.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-02-ctwgt-gunmetal-silver.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-02-ctwgt-gunmetal-silver-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-02-ctwgt-gunmetal-silver-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-02-ctwgt-gunmetal-silver-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 123036,
+   "productPixels": 626400
+  },
+  "assets/images/mags/TSR/tsr1143-03-ctwgt-satin-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-03-ctwgt-satin-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-03-ctwgt-satin-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-03-ctwgt-satin-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-03-ctwgt-satin-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 82922,
+   "productPixels": 629600
+  },
+  "assets/images/mags/TSR/tsr1143-04-fbx019-ce28-bronze.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-04-fbx019-ce28-bronze.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-04-fbx019-ce28-bronze-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-04-fbx019-ce28-bronze-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-04-fbx019-ce28-bronze-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 39202,
+   "productPixels": 616800
+  },
+  "assets/images/mags/TSR/tsr1143-05-fbx019-ce28-gunmetal-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-05-fbx019-ce28-gunmetal-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-05-fbx019-ce28-gunmetal-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-05-fbx019-ce28-gunmetal-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-05-fbx019-ce28-gunmetal-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 81615,
+   "productPixels": 616800
+  },
+  "assets/images/mags/TSR/tsr1143-06-fbx022-rpf1-gunmetal-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-06-fbx022-rpf1-gunmetal-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-06-fbx022-rpf1-gunmetal-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-06-fbx022-rpf1-gunmetal-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-06-fbx022-rpf1-gunmetal-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 79474,
+   "productPixels": 616800
+  },
+  "assets/images/mags/TSR/tsr1143-07-fbx022-rpf1-silver.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-07-fbx022-rpf1-silver.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-07-fbx022-rpf1-silver-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-07-fbx022-rpf1-silver-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-07-fbx022-rpf1-silver-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 197929,
+   "productPixels": 618400
+  },
+  "assets/images/mags/TSR/tsr1143-08-te37-gunmetal-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-08-te37-gunmetal-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-08-te37-gunmetal-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-08-te37-gunmetal-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-08-te37-gunmetal-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40476,
+   "productPixels": 622400
+  },
+  "assets/images/mags/TSR/tsr1143-09-tsr15-matte-gray.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-09-tsr15-matte-gray.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-09-tsr15-matte-gray-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-09-tsr15-matte-gray-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-09-tsr15-matte-gray-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 77445,
+   "productPixels": 624000
+  },
+  "assets/images/mags/TSR/tsr1143-10-sanfo-satin-black-17x7.5-5x114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-10-sanfo-satin-black-17x7.5-5x114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-10-sanfo-satin-black-17x7.5-5x114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-10-sanfo-satin-black-17x7.5-5x114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-10-sanfo-satin-black-17x7.5-5x114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 50384,
+   "productPixels": 625600
+  },
+  "assets/images/mags/TSR/tsr1143-11-sanfo-satin-dark-bronze-17x7.5-5x114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-11-sanfo-satin-dark-bronze-17x7.5-5x114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-11-sanfo-satin-dark-bronze-17x7.5-5x114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-11-sanfo-satin-dark-bronze-17x7.5-5x114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-11-sanfo-satin-dark-bronze-17x7.5-5x114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 58748,
+   "productPixels": 627200
+  },
+  "assets/images/mags/TSR/tsr1143-12-sanfo-satin-dark-gunmetal-17x7.5-5x114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-12-sanfo-satin-dark-gunmetal-17x7.5-5x114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-12-sanfo-satin-dark-gunmetal-17x7.5-5x114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-12-sanfo-satin-dark-gunmetal-17x7.5-5x114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-12-sanfo-satin-dark-gunmetal-17x7.5-5x114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 66545,
+   "productPixels": 624000
+  },
+  "assets/images/mags/TSR/tsr1143-13-oregon-black-machine-black-clear-17x7.5-5x114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-13-oregon-black-machine-black-clear-17x7.5-5x114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-13-oregon-black-machine-black-clear-17x7.5-5x114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-13-oregon-black-machine-black-clear-17x7.5-5x114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-13-oregon-black-machine-black-clear-17x7.5-5x114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 62888,
+   "productPixels": 620800
+  },
+  "assets/images/mags/TSR/tsr1143-14-ts07-gloss-black-milled-polish-lip-18x8.5-5x114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-14-ts07-gloss-black-milled-polish-lip-18x8.5-5x114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-14-ts07-gloss-black-milled-polish-lip-18x8.5-5x114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-14-ts07-gloss-black-milled-polish-lip-18x8.5-5x114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-14-ts07-gloss-black-milled-polish-lip-18x8.5-5x114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 90144,
+   "productPixels": 618400
+  },
+  "assets/images/mags/TSR/tsr1143-15-ts07-gloss-black-rainbow-coat-18x8.5-5x114.3.jpg": {
+   "original": "assets/images/mags/TSR/tsr1143-15-ts07-gloss-black-rainbow-coat-18x8.5-5x114.3.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1143-15-ts07-gloss-black-rainbow-coat-18x8.5-5x114.3-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-15-ts07-gloss-black-rainbow-coat-18x8.5-5x114.3-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1143-15-ts07-gloss-black-rainbow-coat-18x8.5-5x114.3-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 51636,
+   "productPixels": 617600
+  },
+  "assets/images/mags/TSR/tsr139-7-05-dx541-flat-black-18x9-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-05-dx541-flat-black-18x9-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-05-dx541-flat-black-18x9-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-05-dx541-flat-black-18x9-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-05-dx541-flat-black-18x9-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 38037,
+   "productPixels": 622400
+  },
+  "assets/images/mags/TSR/tsr139-7-06-dx541-full-machine-face-18x9-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-06-dx541-full-machine-face-18x9-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-06-dx541-full-machine-face-18x9-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-06-dx541-full-machine-face-18x9-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-06-dx541-full-machine-face-18x9-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 134668,
+   "productPixels": 630400
+  },
+  "assets/images/mags/TSR/tsr139-7-07-fbx377-57drx-bronze-almite-18x9-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-07-fbx377-57drx-bronze-almite-18x9-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-07-fbx377-57drx-bronze-almite-18x9-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-07-fbx377-57drx-bronze-almite-18x9-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-07-fbx377-57drx-bronze-almite-18x9-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 73674,
+   "productPixels": 624000
+  },
+  "assets/images/mags/TSR/tsr139-7-08-s1ff-bronze-18x9-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-08-s1ff-bronze-18x9-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-08-s1ff-bronze-18x9-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-08-s1ff-bronze-18x9-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-08-s1ff-bronze-18x9-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 32483,
+   "productPixels": 629600
+  },
+  "assets/images/mags/TSR/tsr139-7-09-s1ff-satin-black-18x9-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-09-s1ff-satin-black-18x9-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-09-s1ff-satin-black-18x9-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-09-s1ff-satin-black-18x9-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-09-s1ff-satin-black-18x9-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 21024,
+   "productPixels": 628800
+  },
+  "assets/images/mags/TSR/tsr139-7-10-s1ff-satin-silver-18x9-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-10-s1ff-satin-silver-18x9-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-10-s1ff-satin-silver-18x9-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-10-s1ff-satin-silver-18x9-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-10-s1ff-satin-silver-18x9-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 200083,
+   "productPixels": 630400
+  },
+  "assets/images/mags/TSR/tsr139-7-11-t1ff-gloss-black-machine-lip-18x8.5-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-11-t1ff-gloss-black-machine-lip-18x8.5-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-11-t1ff-gloss-black-machine-lip-18x8.5-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-11-t1ff-gloss-black-machine-lip-18x8.5-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-11-t1ff-gloss-black-machine-lip-18x8.5-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 87443,
+   "productPixels": 618400
+  },
+  "assets/images/mags/TSR/tsr139-7-12-t1ff-gloss-black-rainbow-coat-18x8.5-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-12-t1ff-gloss-black-rainbow-coat-18x8.5-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-12-t1ff-gloss-black-rainbow-coat-18x8.5-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-12-t1ff-gloss-black-rainbow-coat-18x8.5-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-12-t1ff-gloss-black-rainbow-coat-18x8.5-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 52043,
+   "productPixels": 617600
+  },
+  "assets/images/mags/TSR/tsr139-7-13-tsr18-black-lip-polish-18x9-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-13-tsr18-black-lip-polish-18x9-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-13-tsr18-black-lip-polish-18x9-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-13-tsr18-black-lip-polish-18x9-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-13-tsr18-black-lip-polish-18x9-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 87242,
+   "productPixels": 622400
+  },
+  "assets/images/mags/TSR/tsr139-7-14-tsr18-hyper-silver-18x9-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr139-7-14-tsr18-hyper-silver-18x9-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr139-7-14-tsr18-hyper-silver-18x9-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-14-tsr18-hyper-silver-18x9-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr139-7-14-tsr18-hyper-silver-18x9-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 156425,
+   "productPixels": 620000
+  },
+  "assets/images/mags/TSR/tsr1397-01-xy09-satin-dark-bronze-17x8.5-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr1397-01-xy09-satin-dark-bronze-17x8.5-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1397-01-xy09-satin-dark-bronze-17x8.5-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1397-01-xy09-satin-dark-bronze-17x8.5-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1397-01-xy09-satin-dark-bronze-17x8.5-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 94813,
+   "productPixels": 616800
+  },
+  "assets/images/mags/TSR/tsr1397-02-xy09-satin-dark-gunmetal-17x8.5-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr1397-02-xy09-satin-dark-gunmetal-17x8.5-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1397-02-xy09-satin-dark-gunmetal-17x8.5-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1397-02-xy09-satin-dark-gunmetal-17x8.5-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1397-02-xy09-satin-dark-gunmetal-17x8.5-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 83448,
+   "productPixels": 615200
+  },
+  "assets/images/mags/TSR/tsr1397-03-xy66-t2ff-black-milled-17x8.5-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr1397-03-xy66-t2ff-black-milled-17x8.5-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1397-03-xy66-t2ff-black-milled-17x8.5-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1397-03-xy66-t2ff-black-milled-17x8.5-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1397-03-xy66-t2ff-black-milled-17x8.5-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 29762,
+   "productPixels": 615200
+  },
+  "assets/images/mags/TSR/tsr1397-04-xy66-t2ff-dark-gunmetal-17x8.5-6x139.7.jpg": {
+   "original": "assets/images/mags/TSR/tsr1397-04-xy66-t2ff-dark-gunmetal-17x8.5-6x139.7.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr1397-04-xy66-t2ff-dark-gunmetal-17x8.5-6x139.7-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr1397-04-xy66-t2ff-dark-gunmetal-17x8.5-6x139.7-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr1397-04-xy66-t2ff-dark-gunmetal-17x8.5-6x139.7-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 43079,
+   "productPixels": 613600
+  },
+  "assets/images/mags/TSR/tsr16-01-ctwgt-satin-black.jpg": {
+   "original": "assets/images/mags/TSR/tsr16-01-ctwgt-satin-black.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr16-01-ctwgt-satin-black-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr16-01-ctwgt-satin-black-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr16-01-ctwgt-satin-black-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 85223,
+   "productPixels": 630400
+  },
+  "assets/images/mags/TSR/tsr16-04-t2ff-gunmetal-black-130pcd.jpg": {
+   "original": "assets/images/mags/TSR/tsr16-04-t2ff-gunmetal-black-130pcd.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr16-04-t2ff-gunmetal-black-130pcd-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr16-04-t2ff-gunmetal-black-130pcd-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr16-04-t2ff-gunmetal-black-130pcd-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 40123,
+   "productPixels": 615200
+  },
+  "assets/images/mags/TSR/tsr16-06-tc105x-gloss-gunmetal.jpg": {
+   "original": "assets/images/mags/TSR/tsr16-06-tc105x-gloss-gunmetal.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr16-06-tc105x-gloss-gunmetal-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr16-06-tc105x-gloss-gunmetal-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr16-06-tc105x-gloss-gunmetal-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 34582,
+   "productPixels": 630400
+  },
+  "assets/images/mags/TSR/tsr_04.jpg": {
+   "original": "assets/images/mags/TSR/tsr_04.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr_04-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 48697,
+   "productPixels": 373296
+  },
+  "assets/images/mags/TSR/tsr_05.jpg": {
+   "original": "assets/images/mags/TSR/tsr_05.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr_05-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr_05-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 43803,
+   "productPixels": 358130
+  },
+  "assets/images/mags/TSR/tsr_07.jpg": {
+   "original": "assets/images/mags/TSR/tsr_07.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr_07-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr_07-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr_07-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 19319,
+   "productPixels": 363465
+  },
+  "assets/images/mags/TSR/tsr_08.jpg": {
+   "original": "assets/images/mags/TSR/tsr_08.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr_08-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr_08-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr_08-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 75367,
+   "productPixels": 356986
+  },
+  "assets/images/mags/TSR/tsr_09.jpg": {
+   "original": "assets/images/mags/TSR/tsr_09.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr_09-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr_09-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr_09-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 52957,
+   "productPixels": 363528
+  },
+  "assets/images/mags/TSR/tsr_10.jpg": {
+   "original": "assets/images/mags/TSR/tsr_10.jpg",
+   "cutout": "assets/images-cutout/mags/TSR/tsr_10-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TSR/tsr_10-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TSR/tsr_10-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 56432,
+   "productPixels": 341031
+  },
+  "assets/images/mags/TWG/twg_00.jpg": {
+   "original": "assets/images/mags/TWG/twg_00.jpg",
+   "cutout": "assets/images-cutout/mags/TWG/twg_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TWG/twg_00-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TWG/twg_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 47009,
+   "productPixels": 343347
+  },
+  "assets/images/mags/TWG/twg_01.jpg": {
+   "original": "assets/images/mags/TWG/twg_01.jpg",
+   "cutout": "assets/images-cutout/mags/TWG/twg_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TWG/twg_01-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TWG/twg_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 13023,
+   "productPixels": 344544
+  },
+  "assets/images/mags/TWG/twg_02.jpg": {
+   "original": "assets/images/mags/TWG/twg_02.jpg",
+   "cutout": "assets/images-cutout/mags/TWG/twg_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/mags/TWG/twg_02-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/mags/TWG/twg_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 10382,
+   "productPixels": 343347
+  },
+  "assets/images/tires/AMP/amp_00.jpg": {
+   "original": "assets/images/tires/AMP/amp_00.jpg",
+   "cutout": "assets/images-cutout/tires/AMP/amp_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/AMP/amp_00-lg.jpg",
+    "w": 536,
+    "h": 536
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/AMP/amp_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 9190,
+   "productPixels": 92002
+  },
+  "assets/images/tires/AMP/amp_01.jpg": {
+   "original": "assets/images/tires/AMP/amp_01.jpg",
+   "cutout": "assets/images-cutout/tires/AMP/amp_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/AMP/amp_01-lg.jpg",
+    "w": 717,
+    "h": 717
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/AMP/amp_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 3568,
+   "productPixels": 137760
+  },
+  "assets/images/tires/AMP/amp_02.jpg": {
+   "original": "assets/images/tires/AMP/amp_02.jpg",
+   "cutout": "assets/images-cutout/tires/AMP/amp_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/AMP/amp_02-lg.jpg",
+    "w": 507,
+    "h": 507
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/AMP/amp_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 2208,
+   "productPixels": 74844
+  },
+  "assets/images/tires/AMP/amp_03.jpg": {
+   "original": "assets/images/tires/AMP/amp_03.jpg",
+   "cutout": "assets/images-cutout/tires/AMP/amp_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/AMP/amp_03-lg.jpg",
+    "w": 548,
+    "h": 548
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/AMP/amp_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 2364,
+   "productPixels": 93732
+  },
+  "assets/images/tires/Forceland/forceland_00.jpg": {
+   "original": "assets/images/tires/Forceland/forceland_00.jpg",
+   "cutout": "assets/images-cutout/tires/Forceland/forceland_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Forceland/forceland_00-lg.jpg",
+    "w": 684,
+    "h": 684
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Forceland/forceland_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 4430,
+   "productPixels": 115889
+  },
+  "assets/images/tires/Forceland/forceland_01.jpg": {
+   "original": "assets/images/tires/Forceland/forceland_01.jpg",
+   "cutout": "assets/images-cutout/tires/Forceland/forceland_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Forceland/forceland_01-lg.jpg",
+    "w": 672,
+    "h": 672
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Forceland/forceland_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 5834,
+   "productPixels": 110714
+  },
+  "assets/images/tires/Forceland/forceland_02.jpg": {
+   "original": "assets/images/tires/Forceland/forceland_02.jpg",
+   "cutout": "assets/images-cutout/tires/Forceland/forceland_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Forceland/forceland_02-lg.jpg",
+    "w": 691,
+    "h": 691
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Forceland/forceland_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 12733,
+   "productPixels": 131220
+  },
+  "assets/images/tires/Forceland/forceland_03.jpg": {
+   "original": "assets/images/tires/Forceland/forceland_03.jpg",
+   "cutout": "assets/images-cutout/tires/Forceland/forceland_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Forceland/forceland_03-lg.jpg",
+    "w": 626,
+    "h": 626
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Forceland/forceland_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 7027,
+   "productPixels": 121477
+  },
+  "assets/images/tires/Lenso/lenso_00.jpg": {
+   "original": "assets/images/tires/Lenso/lenso_00.jpg",
+   "cutout": "assets/images-cutout/tires/Lenso/lenso_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Lenso/lenso_00-lg.jpg",
+    "w": 701,
+    "h": 701
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Lenso/lenso_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 3056,
+   "productPixels": 114258
+  },
+  "assets/images/tires/Lenso/lenso_01.jpg": {
+   "original": "assets/images/tires/Lenso/lenso_01.jpg",
+   "cutout": "assets/images-cutout/tires/Lenso/lenso_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Lenso/lenso_01-lg.jpg",
+    "w": 473,
+    "h": 473
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Lenso/lenso_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 2496,
+   "productPixels": 64264
+  },
+  "assets/images/tires/Lenso/lenso_02.jpg": {
+   "original": "assets/images/tires/Lenso/lenso_02.jpg",
+   "cutout": "assets/images-cutout/tires/Lenso/lenso_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Lenso/lenso_02-lg.jpg",
+    "w": 491,
+    "h": 491
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Lenso/lenso_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 913,
+   "productPixels": 70848
+  },
+  "assets/images/tires/Lenso/lenso_03.jpg": {
+   "original": "assets/images/tires/Lenso/lenso_03.jpg",
+   "cutout": "assets/images-cutout/tires/Lenso/lenso_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Lenso/lenso_03-lg.jpg",
+    "w": 572,
+    "h": 572
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Lenso/lenso_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 4258,
+   "productPixels": 102510
+  },
+  "assets/images/tires/Lenso/lenso_04.jpg": {
+   "original": "assets/images/tires/Lenso/lenso_04.jpg",
+   "cutout": "assets/images-cutout/tires/Lenso/lenso_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Lenso/lenso_04-lg.jpg",
+    "w": 712,
+    "h": 712
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Lenso/lenso_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 5062,
+   "productPixels": 133023
+  },
+  "assets/images/tires/Lenso/lenso_05.jpg": {
+   "original": "assets/images/tires/Lenso/lenso_05.jpg",
+   "cutout": "assets/images-cutout/tires/Lenso/lenso_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Lenso/lenso_05-lg.jpg",
+    "w": 495,
+    "h": 495
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Lenso/lenso_05-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 2128,
+   "productPixels": 66120
+  },
+  "assets/images/tires/Maxtrek/maxtrek_00.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_00.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_00-lg.jpg",
+    "w": 677,
+    "h": 677
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 5469,
+   "productPixels": 121085
+  },
+  "assets/images/tires/Maxtrek/maxtrek_01.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_01.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_01-lg.jpg",
+    "w": 567,
+    "h": 567
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 4245,
+   "productPixels": 84992
+  },
+  "assets/images/tires/Maxtrek/maxtrek_02.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_02.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_02-lg.jpg",
+    "w": 488,
+    "h": 488
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 1758,
+   "productPixels": 81224
+  },
+  "assets/images/tires/Maxtrek/maxtrek_03.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_03.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_03-lg.jpg",
+    "w": 483,
+    "h": 483
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 1412,
+   "productPixels": 79806
+  },
+  "assets/images/tires/Maxtrek/maxtrek_04.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_04.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_04-lg.jpg",
+    "w": 520,
+    "h": 520
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 3361,
+   "productPixels": 84790
+  },
+  "assets/images/tires/Maxtrek/maxtrek_05.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_05.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_05-lg.jpg",
+    "w": 398,
+    "h": 398
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_05-sm.jpg",
+    "w": 398,
+    "h": 398
+   },
+   "highlightPixelsSoftened": 3855,
+   "productPixels": 43105
+  },
+  "assets/images/tires/Maxtrek/maxtrek_06.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_06.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_06-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_06-lg.jpg",
+    "w": 541,
+    "h": 541
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_06-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 4783,
+   "productPixels": 80201
+  },
+  "assets/images/tires/Maxtrek/maxtrek_07.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_07.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_07-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_07-lg.jpg",
+    "w": 546,
+    "h": 546
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_07-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 4352,
+   "productPixels": 76480
+  },
+  "assets/images/tires/Maxtrek/maxtrek_08.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_08.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_08-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_08-lg.jpg",
+    "w": 456,
+    "h": 456
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_08-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 546,
+   "productPixels": 44322
+  },
+  "assets/images/tires/Maxtrek/maxtrek_09.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_09.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_09-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_09-lg.jpg",
+    "w": 440,
+    "h": 440
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_09-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 4888,
+   "productPixels": 50310
+  },
+  "assets/images/tires/Maxtrek/maxtrek_10.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_10.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_10-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_10-lg.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_10-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 12282,
+   "productPixels": 476800
+  },
+  "assets/images/tires/Maxtrek/maxtrek_11.jpg": {
+   "original": "assets/images/tires/Maxtrek/maxtrek_11.jpg",
+   "cutout": "assets/images-cutout/tires/Maxtrek/maxtrek_11-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_11-lg.jpg",
+    "w": 587,
+    "h": 587
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Maxtrek/maxtrek_11-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 2957,
+   "productPixels": 90472
+  },
+  "assets/images/tires/Raiden/raiden_00.jpg": {
+   "original": "assets/images/tires/Raiden/raiden_00.jpg",
+   "cutout": "assets/images-cutout/tires/Raiden/raiden_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Raiden/raiden_00-lg.jpg",
+    "w": 860,
+    "h": 860
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Raiden/raiden_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 10114,
+   "productPixels": 186480
+  },
+  "assets/images/tires/Raiden/raiden_01.jpg": {
+   "original": "assets/images/tires/Raiden/raiden_01.jpg",
+   "cutout": "assets/images-cutout/tires/Raiden/raiden_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Raiden/raiden_01-lg.jpg",
+    "w": 500,
+    "h": 500
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Raiden/raiden_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 3017,
+   "productPixels": 62409
+  },
+  "assets/images/tires/Sumaxx/sumaxx_00.jpg": {
+   "original": "assets/images/tires/Sumaxx/sumaxx_00.jpg",
+   "cutout": "assets/images-cutout/tires/Sumaxx/sumaxx_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_00-lg.jpg",
+    "w": 367,
+    "h": 367
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_00-sm.jpg",
+    "w": 367,
+    "h": 367
+   },
+   "highlightPixelsSoftened": 924,
+   "productPixels": 43860
+  },
+  "assets/images/tires/Sumaxx/sumaxx_01.jpg": {
+   "original": "assets/images/tires/Sumaxx/sumaxx_01.jpg",
+   "cutout": "assets/images-cutout/tires/Sumaxx/sumaxx_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_01-lg.jpg",
+    "w": 500,
+    "h": 500
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 3652,
+   "productPixels": 70906
+  },
+  "assets/images/tires/Sumaxx/sumaxx_02.jpg": {
+   "original": "assets/images/tires/Sumaxx/sumaxx_02.jpg",
+   "cutout": "assets/images-cutout/tires/Sumaxx/sumaxx_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_02-lg.jpg",
+    "w": 480,
+    "h": 480
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 4714,
+   "productPixels": 71093
+  },
+  "assets/images/tires/Sumaxx/sumaxx_03.jpg": {
+   "original": "assets/images/tires/Sumaxx/sumaxx_03.jpg",
+   "cutout": "assets/images-cutout/tires/Sumaxx/sumaxx_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_03-lg.jpg",
+    "w": 490,
+    "h": 490
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 7090,
+   "productPixels": 64288
+  },
+  "assets/images/tires/Sumaxx/sumaxx_04.jpg": {
+   "original": "assets/images/tires/Sumaxx/sumaxx_04.jpg",
+   "cutout": "assets/images-cutout/tires/Sumaxx/sumaxx_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_04-lg.jpg",
+    "w": 742,
+    "h": 742
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Sumaxx/sumaxx_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 4085,
+   "productPixels": 189225
+  },
+  "assets/images/tires/Winrun/winrun_00.jpg": {
+   "original": "assets/images/tires/Winrun/winrun_00.jpg",
+   "cutout": "assets/images-cutout/tires/Winrun/winrun_00-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Winrun/winrun_00-lg.jpg",
+    "w": 671,
+    "h": 671
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Winrun/winrun_00-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 10766,
+   "productPixels": 122616
+  },
+  "assets/images/tires/Winrun/winrun_01.jpg": {
+   "original": "assets/images/tires/Winrun/winrun_01.jpg",
+   "cutout": "assets/images-cutout/tires/Winrun/winrun_01-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Winrun/winrun_01-lg.jpg",
+    "w": 671,
+    "h": 671
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Winrun/winrun_01-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 2949,
+   "productPixels": 91962
+  },
+  "assets/images/tires/Winrun/winrun_02.jpg": {
+   "original": "assets/images/tires/Winrun/winrun_02.jpg",
+   "cutout": "assets/images-cutout/tires/Winrun/winrun_02-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Winrun/winrun_02-lg.jpg",
+    "w": 520,
+    "h": 520
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Winrun/winrun_02-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 1179,
+   "productPixels": 59780
+  },
+  "assets/images/tires/Winrun/winrun_03.jpg": {
+   "original": "assets/images/tires/Winrun/winrun_03.jpg",
+   "cutout": "assets/images-cutout/tires/Winrun/winrun_03-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Winrun/winrun_03-lg.jpg",
+    "w": 580,
+    "h": 580
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Winrun/winrun_03-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 4534,
+   "productPixels": 91460
+  },
+  "assets/images/tires/Winrun/winrun_04.jpg": {
+   "original": "assets/images/tires/Winrun/winrun_04.jpg",
+   "cutout": "assets/images-cutout/tires/Winrun/winrun_04-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Winrun/winrun_04-lg.jpg",
+    "w": 444,
+    "h": 444
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Winrun/winrun_04-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 1140,
+   "productPixels": 42640
+  },
+  "assets/images/tires/Winrun/winrun_05.jpg": {
+   "original": "assets/images/tires/Winrun/winrun_05.jpg",
+   "cutout": "assets/images-cutout/tires/Winrun/winrun_05-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Winrun/winrun_05-lg.jpg",
+    "w": 529,
+    "h": 529
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Winrun/winrun_05-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 3911,
+   "productPixels": 75020
+  },
+  "assets/images/tires/Winrun/winrun_06.jpg": {
+   "original": "assets/images/tires/Winrun/winrun_06.jpg",
+   "cutout": "assets/images-cutout/tires/Winrun/winrun_06-lg.png",
+   "lg": {
+    "path": "assets/images-studio/tires/Winrun/winrun_06-lg.jpg",
+    "w": 520,
+    "h": 520
+   },
+   "sm": {
+    "path": "assets/images-studio/tires/Winrun/winrun_06-sm.jpg",
+    "w": 420,
+    "h": 420
+   },
+   "highlightPixelsSoftened": 1583,
+   "productPixels": 71980
+  }
+ }
+}

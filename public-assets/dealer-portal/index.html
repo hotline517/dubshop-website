@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dealer Application Portal — DubShop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<style>
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #portal-detail-modal, #portal-detail-modal * {
+    visibility: visible;
+  }
+  #portal-detail-modal {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: auto !important;
+    background: white;
+    overflow: visible !important;
+  }
+  .admin-modal-panel {
+    max-height: none !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    width: 100% !important;
+  }
+  #portal-detail-body {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .da-detail-grid {
+    display: block !important;
+  }
+  #portal-print-btn, #portal-delete-btn, .admin-modal-close, .admin-modal-backdrop {
+    display: none !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="speed-stripe"></div>
+
+<!-- ===== LOGIN ===== -->
+<div id="portal-login-gate" class="admin-gate">
+  <div class="admin-card">
+    <h1>Dealer Application Portal</h1>
+    <p class="muted">Sign in with the agent account your admin created for you. This is separate from the main Admin Panel — it only opens Dealer Applications.</p>
+    <label class="fld"><span>Email</span><input type="email" id="portal-email" autocomplete="username"></label>
+    
+    <label class="fld" style="position: relative;">
+      <span>Password</span>
+      <div style="position: relative; display: flex; align-items: center;">
+        <input type="password" id="portal-password" autocomplete="current-password" style="width: 100%; padding-right: 40px;">
+        <button type="button" id="toggle-portal-password" style="position: absolute; right: 10px; background: none; border: none; cursor: pointer; font-size: 14px;" title="Toggle Password">👁️</button>
+      </div>
+    </label>
+
+    <button class="btn btn-primary" id="portal-login-btn" style="width:100%; justify-content:center;">Sign in</button>
+    <p class="err" id="portal-login-error"></p>
+  </div>
+</div>
+
+<!-- ===== PORTAL ===== -->
+<div id="portal-app" style="display:none;">
+  <header class="admin-header">
+    <div class="container admin-header-inner">
+      <div>
+        <h1>Dealer Application Portal</h1>
+        <p class="muted" id="portal-whoami"></p>
+      </div>
+      <div>
+        <button class="btn btn-outline-dark" id="portal-logout-btn">Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container admin-main">
+    <h2 id="portal-welcome" class="portal-welcome">Welcome</h2>
+
+    <div class="portal-stats" id="portal-stats"></div>
+
+    <section class="admin-section">
+      <div class="admin-toolbar">
+        <input type="text" class="admin-search" id="portal-search" placeholder="Search business or contact name…">
+        <select class="admin-search" id="portal-status-filter" style="max-width:180px;">
+          <option value="">All statuses</option>
+          <option>NEW</option><option>UNDER_REVIEW</option><option>CONTACTED</option>
+          <option>QUALIFIED</option><option>APPROVED</option><option>REJECTED</option>
+        </select>
+        <span class="count" id="portal-count"></span>
+      </div>
+      <div class="admin-table-wrap"><table class="admin-table" id="portal-table"></table></div>
+    </section>
+  </main>
+</div>
+
+<!-- ===== APPLICATION DETAIL ===== -->
+<div class="admin-modal" id="portal-detail-modal" aria-hidden="true">
+  <div class="admin-modal-backdrop" data-portal-modal-close="1"></div>
+  <div class="admin-modal-panel" style="max-width:640px;">
+    <button class="admin-modal-close" data-portal-modal-close="1" aria-label="Close">✕</button>
+    <h2 id="portal-detail-title">Application</h2>
+    <div id="portal-detail-body"></div>
+  </div>
+</div>
+
+<script src="../assets/js/api-config.js"></script>
+<script src="js/dealer-portal.js"></script>
+<script>
+  const togglePortalBtn = document.getElementById('toggle-portal-password');
+  const portalPasswordInput = document.getElementById('portal-password');
+  if (togglePortalBtn && portalPasswordInput) {
+    togglePortalBtn.addEventListener('click', () => {
+      const type = portalPasswordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+      portalPasswordInput.setAttribute('type', type);
+      togglePortalBtn.textContent = type === 'password' ? '👁️️' : '🙈';
+    });
+  }
+</script>
+</body>
+</html>

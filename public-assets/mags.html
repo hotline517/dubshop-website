@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop Mags — DubShop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/dubshop.css">
+</head>
+<body>
+<div class="page-loader" aria-hidden="true"></div>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo" aria-label="DubShop — Home">
+      <img src="assets/images/Dubshop logo.webp" alt="DubShop" width="164" height="30">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="mags.html" class="active" aria-current="page">Mags</a></li>
+      <li><a href="shop.html">Tires</a></li>
+      <li><a href="4x4.html">4x4</a></li>
+      <li><a href="tire-calculator/tire-calculator.html">Tire Calc</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="mags.html">Mags</a></li>
+      <li><a href="4x4.html">4x4</a></li>
+      <li><a href="shop.html">Tires</a></li>
+      <li><a href="tire-calculator/tire-calculator.html">Tire Calculator</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="shop-header" data-word="MAGS">
+  <div class="container">
+    <h1 class="shop-title-in" data-setting="mags_page_title">Shop Mags</h1>
+    <p class="shop-sub-in" data-setting="mags_page_subtitle">Upgrade your vehicle's stance and aesthetic with our premium selection of authentic wheels. Choose by size, accurate bolt pattern holes, and durable finishes straight from our official price list to guarantee a flawless, aggressive look.</p>
+  </div>
+</header>
+
+<div class="filter-bar filter-bar-in" id="filter-bar">
+  <div class="container filter-bar-inner">
+    <label class="tm-search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="search" id="search-input" data-smart-search data-kind="mag" placeholder="Search size, vehicle, mags or tires..." aria-label="Search mags by size, vehicle or name">
+    </label>
+    <select class="tm-select" id="sort-select" aria-label="Sort">
+      <option value="default">Sort: Default</option>
+      <option value="holes-asc">Holes: Fewest to Most</option>
+      <option value="low-high">Price: Low to High</option>
+      <option value="high-low">Price: High to Low</option>
+      <option value="brand">Brand: A-Z</option>
+    </select>
+  </div>
+  <div class="container filter-bar-inner ms-row" id="ms-row">
+    <div class="ms-dropdown" data-key="brand"><button type="button" class="ms-trigger">Brand<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button><div class="ms-panel"></div></div>
+    <div class="ms-dropdown" data-key="holes"><button type="button" class="ms-trigger">Holes<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button><div class="ms-panel"></div></div>
+    <div class="ms-dropdown" data-key="rim"><button type="button" class="ms-trigger">Rim Size<svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button><div class="ms-panel"></div></div>
+    <button type="button" class="ms-clear" id="ms-clear-all" style="display:none;">Clear filters ✕</button>
+  </div>
+</div>
+
+<main class="container">
+  <div class="shop-results-bar"><div class="results-count" id="results-count">Showing all mags</div></div>
+  <div id="search-notes" class="ss-notes" hidden aria-live="polite"></div>
+  <div class="pgrid" id="mag-list"></div>
+  <div class="empty-state" id="empty-state" style="display:none;"><div class="big">No mags match that search</div><p>Try a rim size like <b>17</b> or <b>R16</b>, a tire size like <b>205/55R16</b> (printed on your tire's sidewall), or clear a filter. Not sure? <a href="index.html#contact">Ask us</a> — we'll check fitment for you.</p></div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-grid">
+      <div class="site-footer-col">
+        <h4>DubShop</h4>
+        <p>Authentic mags, performance tires, and 4x4 parts — priced as listed, fitted right the first time.</p>
+      </div>
+      <div class="site-footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="mags.html">MAGS</a></li>
+          <li><a href="4x4.html">4X4</a></li>
+          <li><a href="shop.html">TIRE</a></li>
+          <li><a href="tire-calculator/tire-calculator.html">TIRE CALC</a></li>
+          <li><a href="index.html#contact">CONTACT</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="mags.html">Wheels</a></li>
+          <li><a href="shop.html">Tires</a></li>
+          <li><a href="4x4.html">4x4 Parts</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-col">
+        <h4>Contact Info</h4>
+        <p data-setting="contact_mobile">0916-XXX-XXXX</p>
+        <p data-setting="contact_landline">8XXX-XXXX</p>
+        <p style="margin-top: 6px; font-size: 12.5px; color: rgba(255,255,255,0.8);" data-setting="contact_email">inquiries@dubshop.com</p>
+      </div>
+    </div>
+    <div class="site-footer-bottom">
+      <span>&copy; 2026 DubShop. Mags &amp; Tires.</span>
+      <span>Questions about fitment or stock? <a href="index.html#contact">Contact us</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/mags-data.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/image-opt.js"></script>
+<script src="assets/js/image-cutout.js"></script>
+<script src="assets/js/image-studio.js"></script>
+<script src="assets/js/escape.js"></script>
+<script src="assets/js/smart-search.js"></script>
+<script src="assets/js/product-card.js"></script>
+<script src="assets/js/api-config.js"></script>
+<script src="assets/js/db.js"></script>
+<script src="assets/js/mags.js"></script>
+<script src="assets/js/motion.js"></script>
+<script src="assets/js/product-modal.js"></script>
+<script src="assets/js/image-zoom.js"></script>
+<script src="assets/js/search-ui.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  if (typeof DB !== 'undefined') {
+    DB.loadSettings().then((s) => DB.applySettings(s)).catch((error) => console.warn(error));
+  }
+});
+</script>
+<script src="assets/js/chatbot.js" defer></script>
+</body>
+</html>

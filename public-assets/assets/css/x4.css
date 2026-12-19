@@ -1,0 +1,26 @@
+/* ============================================================
+   Fix para sa 4x4 Item List at Thumbnail Size
+   ============================================================ */
+.tire-row.x4-has-image,
+.x4-row.x4-has-image {
+  display: grid !important;
+  grid-template-columns: 80px minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: 16px !important;
+  padding: 16px !important;
+}
+
+.tire-row-right {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-end !important;
+  gap: 8px !important;
+}
+
+/* Responsive para sa mobile phones */
+@media (max-width: 720px) {
+  .tire-row.x4-has-image,
+  .x4-row.x4-has-image {
+    grid-template-columns: 60px minmax(0, 1fr) !important;
+  }
+}

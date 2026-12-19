@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DubShop — Mags, Tires & 4x4</title>
+<meta name="description" content="DubShop — authentic mags, performance tires and 4x4 parts, priced as listed.">
+<meta name="theme-color" content="#121418">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/dubshop.css">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body class="home">
+<div class="page-loader" aria-hidden="true"></div>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo" aria-label="DubShop — Home">
+      <img src="assets/images/Dubshop logo.webp" alt="DubShop" width="164" height="30">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="mags.html">Mags</a></li>
+      <li><a href="shop.html">Tires</a></li>
+      <li><a href="4x4.html">4x4</a></li>
+      <li><a href="tire-calculator/tire-calculator.html">Tire Calc</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="9" y1="17" x2="21" y2="17"/></svg>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="mags.html">Mags</a></li>
+      <li><a href="shop.html">Tires</a></li>
+      <li><a href="4x4.html">4x4</a></li>
+      <li><a href="tire-calculator/tire-calculator.html">Tire Calculator</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-word" data-parallax="0.18" aria-hidden="true">DUBSHOP</div>
+  <div class="hero-panel" aria-hidden="true"></div>
+
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-title" class="hero-title">
+        <span class="line"><span class="hero-in" style="--d:.25s">DRIVE</span></span>
+        <span class="line"><span class="hero-in" style="--d:.35s">YOUR</span></span>
+        <span class="line"><span class="hero-in" style="--d:.45s">STYLE.</span></span>
+      </h1>
+      <p class="hero-sub hero-in" style="--d:.6s">YOUR WHEELS. YOUR IDENTITY.</p>
+      <form class="hero-search hero-in" style="--d:.65s" action="search.html" method="get" role="search" data-search-form>
+        <label class="tm-search hero-search-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" name="q" data-smart-search placeholder="Search size, vehicle, mags or tires..." aria-label="Search size, vehicle, mags or tires">
+        </label>
+        <button class="btn btn-primary hero-search-btn" type="submit">Search</button>
+      </form>
+      <div class="hero-actions hero-in" style="--d:.7s">
+        <a href="mags.html" class="btn btn-ghost">Shop mags
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="shop.html" class="btn btn-ghost">Shop tires</a>
+      </div>
+    </div>
+
+    <section class="hero-visual hero-brands hero-in" style="--d:.5s" aria-labelledby="brands-title">
+      <h2 id="brands-title" class="brands-title">Brands we offer</h2>
+      <p class="brands-lede">We bring you a curated selection of trusted and high-performance brands for all your off-road, 4x4, and automotive needs. From rugged tires to race wheels and suspension systems, our partners are leaders in quality and innovation.</p>
+      <ul class="logo-grid">
+          <li><img src="assets/images/brands/raffa.png" width="271" height="94" style="--h:31px" alt="Raffa" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/realtruck.png" width="327" height="56" style="--h:22px" alt="RealTruck" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/tsr.png" width="220" height="78" style="--h:31px" alt="TSR Performance Wheels" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/amp-tires.png" width="301" height="76" style="--h:26px" alt="AMP Tires" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/tjm.png" width="173" height="131" style="--h:45px" alt="TJM 4x4 Equipped" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/explorer.png" width="382" height="63" style="--h:21px" alt="Explorer Extreme Performance" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/warn.png" width="243" height="107" style="--h:34px" alt="WARN" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/maxtrek.png" width="310" height="61" style="--h:23px" alt="Maxtrek" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/dirty-life.png" width="214" height="105" style="--h:36px" alt="Dirty Life Race Wheels" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/sumaxx.png" width="402" height="54" style="--h:19px" alt="Sumaxx" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/forceland-tyre.png" width="357" height="108" style="--h:29px" alt="Forceland Tyre" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/journey.png" width="321" height="72" style="--h:25px" alt="Journey Xtreme 4x4 Tires" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/fox.png" width="197" height="136" style="--h:43px" alt="FOX" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/black-mamba.png" width="262" height="140" style="--h:38px" alt="Black Mamba" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/lenso-tires.png" width="252" height="86" style="--h:30px" alt="Lenso Tires" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/ava-gear.png" width="219" height="97" style="--h:35px" alt="AVA Gear" loading="lazy" decoding="async"></li>
+          <li><img src="assets/images/brands/winrun.png" width="364" height="45" style="--h:18px" alt="Winrun" loading="lazy" decoding="async"></li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="hero-foot">
+    <div class="hero-foot-left">
+      <span class="hero-bar" aria-hidden="true"></span>
+      <a href="#range" class="hero-scroll">Scroll to the range</a>
+    </div>
+    <a href="#range" class="hero-card">
+      <span class="hero-card-title">Authentic mags, tires &amp; 4x4 parts.</span>
+      <span class="hero-card-text">Priced as listed, matched to your bolt pattern and rim size.</span>
+      <span class="hero-card-arrow" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- ================= MORE BRANDS (no logo file yet) ================= -->
+<section class="brands" aria-label="More brands on our price list">
+  <div class="container brands-inner">
+    <p class="eyebrow">Also on our price list</p>
+    <ul class="brand-list">
+      <li>305 Forged</li><li>AD</li><li>Vortek</li><li>Kalon</li><li>Rep Wheels</li><li>Raiden</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= FEATURED CATEGORIES ================= -->
+<section class="cats" id="categories" aria-labelledby="cats-title">
+  <div class="container">
+    <header class="section-head section-head--center reveal">
+      <h2 id="cats-title" class="section-title">Featured categories</h2>
+      <p class="section-lede">Explore our top product categories to upgrade your ride with performance, durability, and style. Whether you're hitting the trail or the tarmac, we've got what you need.</p>
+    </header>
+    <div class="cat-grid">
+      <a href="shop.html" class="cat reveal">
+        <div class="cat-media is-studio"><img class="product" src="assets/images-studio/tires/Winrun/winrun_00-sm.jpg" srcset="assets/images-studio/tires/Winrun/winrun_00-sm.jpg 420w, assets/images-studio/tires/Winrun/winrun_00-lg.jpg 671w" sizes="(max-width: 600px) 90vw, 320px" width="420" height="420" loading="lazy" decoding="async" alt="Winrun R330 tire"></div>
+        <div class="cat-body"><h3>Tires</h3><p>Conquer any terrain with high-performance tires built for grip, durability, and control.</p><span class="cat-link">Shop tires <span aria-hidden="true">→</span></span></div>
+      </a>
+      <a href="mags.html" class="cat reveal reveal-d1">
+        <div class="cat-media is-studio"><img class="product" src="assets/images-studio/mags/BlackMamba/blackmamba_00-sm.jpg" srcset="assets/images-studio/mags/BlackMamba/blackmamba_00-sm.jpg 420w, assets/images-studio/mags/BlackMamba/blackmamba_00-lg.jpg 980w" sizes="(max-width: 600px) 90vw, 320px" width="420" height="420" loading="lazy" decoding="async" alt="Black Mamba Kenzo wheel in gloss black lip polish"></div>
+        <div class="cat-body"><h3>Rims</h3><p>Upgrade your look with premium rims designed for style and strength.</p><span class="cat-link">Shop rims <span aria-hidden="true">→</span></span></div>
+      </a>
+      <a href="4x4.html" class="cat reveal reveal-d2">
+        <div class="cat-media cat-media--photo"><img src="assets/images-opt/4x4/Option_4WD/x4-1-1.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Option 4WD OP Supreme front bumper" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='assets/images/4x4/Option_4WD/x4-1-1.jpg'}"></div>
+        <div class="cat-body"><h3>4x4 gears</h3><p>Be trail-ready with rugged 4x4 gear engineered for serious off-road performance.</p><span class="cat-link">Shop 4x4 gear <span aria-hidden="true">→</span></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURED WHEELS ================= -->
+<section class="range" id="range" aria-labelledby="range-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <h2 id="range-title" class="section-title">The wheel wall.</h2>
+      <p class="section-lede">The supplier's own photos of the wheels on our price list, with the background removed. Finish, spokes and lip are exactly as photographed.</p>
+    </header>
+
+    <div class="wall">
+      <a href="mags.html" class="plate reveal">
+        <div class="plate-media is-studio"><img class="product" src="assets/images-studio/mags/BlackMamba/blackmamba_01-sm.jpg" srcset="assets/images-studio/mags/BlackMamba/blackmamba_01-sm.jpg 420w, assets/images-studio/mags/BlackMamba/blackmamba_01-lg.jpg 1000w" sizes="(max-width: 600px) 90vw, 320px" width="420" height="420" loading="lazy" decoding="async" alt="Black Mamba Kenzo wheel, machine face finish"></div>
+        <div class="plate-meta"><span class="plate-brand">Black Mamba</span><span class="plate-model">Kenzo</span><span class="plate-finish">Machine Face</span></div>
+      </a>
+      <a href="mags.html" class="plate reveal reveal-d1">
+        <div class="plate-media is-studio"><img class="product" src="assets/images-studio/mags/305Forged/305forged_00-sm.jpg" srcset="assets/images-studio/mags/305Forged/305forged_00-sm.jpg 420w, assets/images-studio/mags/305Forged/305forged_00-lg.jpg 1000w" sizes="(max-width: 600px) 90vw, 320px" width="420" height="420" loading="lazy" decoding="async" alt="305 Forged UF151 wheel, brushed silver finish"></div>
+        <div class="plate-meta"><span class="plate-brand">305 Forged</span><span class="plate-model">UF151</span><span class="plate-finish">Brushed Silver</span></div>
+      </a>
+      <a href="mags.html" class="plate reveal reveal-d2">
+        <div class="plate-media is-studio"><img class="product" src="assets/images-studio/mags/TSR/tsr09-01-black-lip-polish-17x7.5-8x100-114.3-sm.jpg" srcset="assets/images-studio/mags/TSR/tsr09-01-black-lip-polish-17x7.5-8x100-114.3-sm.jpg 420w, assets/images-studio/mags/TSR/tsr09-01-black-lip-polish-17x7.5-8x100-114.3-lg.jpg 1000w" sizes="(max-width: 600px) 90vw, 320px" width="420" height="420" loading="lazy" decoding="async" alt="TSR TSR09 wheel, black lip polish finish"></div>
+        <div class="plate-meta"><span class="plate-brand">TSR</span><span class="plate-model">TSR09</span><span class="plate-finish">Black Lip Polish</span></div>
+      </a>
+      <a href="mags.html" class="plate reveal reveal-d3">
+        <div class="plate-media is-studio"><img class="product" src="assets/images-studio/mags/AD/ad_01-sm.jpg" srcset="assets/images-studio/mags/AD/ad_01-sm.jpg 420w, assets/images-studio/mags/AD/ad_01-lg.jpg 1000w" sizes="(max-width: 600px) 90vw, 320px" width="420" height="420" loading="lazy" decoding="async" alt="AD 3154 wheel, black polish finish"></div>
+        <div class="plate-meta"><span class="plate-brand">AD</span><span class="plate-model">3154</span><span class="plate-finish">Black Polish</span></div>
+      </a>
+    </div>
+
+    <div class="range-cta reveal"><a href="mags.html" class="btn btn-ghost">See every mag
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ================= BUILD YOUR RIG ================= -->
+<section class="rig" aria-labelledby="rig-title">
+  <div class="container rig-grid">
+    <div class="rig-copy reveal">
+      <h2 id="rig-title" class="rig-title">Build your rig!</h2>
+      <p class="rig-text">Gear up for your next adventure with premium off-road parts and accessories. From lift kits to rooftop tents, we've got everything you need to transform your vehicle into a trail-ready beast. Start building, start exploring.</p>
+      <a href="4x4.html" class="btn btn-primary rig-cta">Order now <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <figure class="rig-photo reveal reveal-d1">
+      <img src="assets/images-opt/4x4/Option_4WD/x4-1-1.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Toyota Hilux Revo fitted with an Option 4WD OP-Supreme front bumper, roof rack and all-terrain tires" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='assets/images/4x4/Option_4WD/x4-1-1.jpg'}">
+    </figure>
+  </div>
+</section>
+
+<!-- ================= FITMENT BANNER ================= -->
+<section class="fit" aria-labelledby="fit-title">
+  <div class="container fit-grid">
+    <div class="fit-copy reveal">
+      <h2 id="fit-title" class="section-title">Check the size before you buy.</h2>
+      <p class="section-lede">Compare your current tire size with a new one — diameter, sidewall and speedometer difference — then send us your vehicle and we'll confirm what fits.</p>
+      <div class="fit-actions">
+        <a href="tire-calculator/tire-calculator.html" class="btn btn-primary">Open tire calculator
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <figure class="fit-photo reveal reveal-d1">
+      <img src="assets/images/landing pages.jpg" width="1024" height="322" loading="lazy" decoding="async" alt="Bronze TSR wheel and all-terrain tire on a pickup in desert terrain">
+    </figure>
+  </div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="why" aria-labelledby="why-title">
+  <div class="container">
+    <h2 id="why-title" class="visually-hidden">Why DubShop</h2>
+    <div class="why-grid">
+      <div class="why-item reveal"><h3>Decades of experience</h3><p>Over 20 years in the automotive industry, from wheels and tires to off-road builds.</p></div>
+      <div class="why-item reveal reveal-d1"><h3>Quality and passion</h3><p>Only authentic products from trusted brands, backed by people who love cars.</p></div>
+      <div class="why-item reveal reveal-d2"><h3>Customer first</h3><p>Ask before you buy. We confirm stock, fitment and installation schedules with you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT US ================= -->
+<section class="about" id="about" aria-labelledby="about-title">
+  <div class="container about-grid">
+    <h2 id="about-title" class="about-title reveal">About us</h2>
+    <ol class="about-years reveal" aria-label="Milestones">
+      <li><span class="about-year">2005</span><span class="about-what">Flagship store opens on Timog Avenue, Quezon City</span></li>
+      <li><span class="about-year">2015</span><span class="about-what">Dubshop turns to the 4x4 / off-road trend</span></li>
+    </ol>
+    <div class="about-copy reveal reveal-d1">
+      <p>Dubshop came about in 2005 with a flagship store located in Timog Avenue in Quezon City. The shop specialized in selling aftermarket wheels and tires brought about by the growing demand from the influx of new car models. The well-appointed wheel/tire shop also became the perfect venue to showcase Dubshop&rsquo;s wide range of wheels to the customers and dealers alike.</p>
+      <p>In 2015 Dubshop foresaw the emerging 4x4/Off-Road trend composed of pick-ups and SUV&rsquo;s. Brought about by severe weather conditions and unfavorable road conditions it became a popular daily driver for most people. To gain the proper expertise in setting up 4x4 suspension systems, Dubshop partnered with Nat&rsquo;s Performance from Davao. This partnership gave rise to the Dubshop Pro Off Road shop, which is a one-stop shop for aftermarket off-road suspension systems and matching off-road wheels/tires.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <h2 id="contact-title" class="section-title">Ready to upgrade your ride?</h2>
+      <p class="section-lede">Send your vehicle model and the size or part you need. We'll confirm stock and installation schedule.</p>
+    </div>
+    <dl class="contact-list reveal reveal-d1">
+      <div><dt>Mobile</dt><dd data-setting="contact_mobile">0916-XXX-XXXX</dd></div>
+      <div><dt>Landline</dt><dd data-setting="contact_landline">8XXX-XXXX</dd></div>
+      <div><dt>Email</dt><dd data-setting="contact_email">inquiries@dubshop.com</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="site-footer-grid">
+      <div class="site-footer-col">
+        <img class="footer-mark" src="assets/images/Dubshop logo.webp" alt="DubShop" width="131" height="24" loading="lazy">
+        <p>Authentic mags, performance tires and 4x4 parts, priced as listed.</p>
+      </div>
+      <div class="site-footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="mags.html">Mags</a></li>
+          <li><a href="shop.html">Tires</a></li>
+          <li><a href="4x4.html">4x4 parts</a></li>
+          <li><a href="tire-calculator/tire-calculator.html">Tire calculator</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="site-footer-col">
+        <h4>Contact</h4>
+        <p data-setting="contact_mobile">0916-XXX-XXXX</p>
+        <p data-setting="contact_landline">8XXX-XXXX</p>
+      </div>
+    </div>
+    <div class="site-footer-bottom">
+      <span>&copy; 2026 DubShop. Wheels &amp; Tires.</span>
+      <span>Questions about fitment or stock? <a href="#contact">Contact us</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/escape.js"></script>
+<script src="assets/js/smart-search.js"></script>
+<script src="assets/js/api-config.js"></script>
+<script src="assets/js/db.js"></script>
+<script src="assets/js/motion.js"></script>
+<script src="assets/js/search-ui.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    if (typeof DB !== 'undefined') {
+      DB.loadSettings().then((s) => DB.applySettings(s)).catch((e) => console.warn(e));
+    }
+  });
+</script>
+<script src="assets/js/chatbot.js" defer></script>
+</body>
+</html>
