@@ -2,7 +2,7 @@
    Load this before any script that talks to the backend.
 */
 (function () {
-  const PRODUCTION_API_BASE = 'https://silverwind-website.onrender.com';
+  const PRODUCTION_API_BASE = window.location.origin;
   const LOCAL_API_BASE = 'http://localhost:4100';
 
   const host = window.location.hostname;

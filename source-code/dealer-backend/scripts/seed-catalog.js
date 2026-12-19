@@ -13,7 +13,7 @@ import pg from 'pg';
 // would do.   Usage: node scripts/seed-catalog.js [--apply]
 
 const apply = process.argv.includes('--apply');
-const root = path.resolve(process.cwd(), '..', 'assets', 'js');
+const root = path.resolve(process.env.SITE_ROOT || '..', 'assets', 'js');
 const SOURCES = [
   { kind: 'tire', file: 'products.js', name: 'TIRE_ROWS' },
   { kind: 'mag', file: 'mags-data.js', name: 'MAG_ROWS' },

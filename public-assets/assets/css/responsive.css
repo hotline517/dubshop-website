@@ -1,0 +1,86 @@
+/* Shared layout rules for the storefront, portals and tire calculator. */
+.nav.is-menu-open .nav-menu {
+  max-height: calc(100dvh - var(--nav-h, 78px) - env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.nav .nav-toggle { min-width: 44px; min-height: 44px; }
+.nav.is-menu-open .nav-menu a { display: flex; align-items: center; min-height: 44px; }
+.pcard, .pcard-body, .pcard-price-wrap, .pm-rel, .fit-form > *,
+.admin-card, .admin-toolbar > *, .edit-fields > *, .da-detail-grid > * { min-width: 0; }
+.pcard-title, .pcard-sub, .pcard-price, .pcard .tm-badge, .da-dl dd,
+.da-doc-list a, .admin-card .err { overflow-wrap: anywhere; white-space: normal; }
+.pcard .tm-badge { max-width: 100%; }
+.pcard-foot { flex-wrap: wrap; gap: 8px; }
+.pcard-foot .contact-btn { min-height: 44px; max-width: 100%; }
+.admin-gate { min-height: 100dvh; }
+.admin-header { position: static; }
+.admin-tabs { top: 0; }
+.admin-tabs-inner, .admin-table-wrap { overscroll-behavior-x: contain; }
+.admin-table-wrap { max-width: 100%; max-height: min(68dvh, 850px); }
+.admin-tab { flex: none; min-height: 44px; }
+.ms-panel { max-height: min(300px, 45dvh); overscroll-behavior: contain; }
+.ms-row .ms-dropdown:last-of-type .ms-panel { left: auto; right: 0; }
+@media (min-width: 580px) and (max-width: 1000px) {
+  .pgrid, .x4-group { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .pcard-body { padding: 12px; }
+  .pcard-title { font-size: 17px; }
+  .pcard-foot { flex-direction: column; align-items: stretch; }
+  .pcard-foot .contact-btn { width: 100%; }
+}
+@media (max-width: 960px) {
+  .filter-bar { position: relative; top: auto !important; padding: 12px 0; }
+  .filter-bar-inner { gap: 8px; }
+  .filter-bar .tm-search { min-width: 0; min-height: 48px; }
+  .tm-search input { min-width: 0; }
+  .ms-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 8px; }
+  .ms-row .ms-dropdown { min-width: 0; position: static; }
+  .ms-row .ms-panel, .ms-row .ms-dropdown:last-of-type .ms-panel {
+    left: 0; right: 0; top: calc(100% + 4px); min-width: 0;
+  }
+  .ms-trigger, .ms-clear, .ms-option, .tm-select { min-height: 44px; }
+  .ms-trigger { width: 100%; justify-content: space-between; padding: 8px 10px; gap: 3px; }
+  .ms-clear { grid-column: 1 / -1; }
+  .ms-option { overflow-wrap: anywhere; }
+  .product-modal-panel { max-height: calc(100dvh - 36px); overscroll-behavior: contain; }
+  .admin-header-inner, .admin-header-inner > div:last-child { flex-wrap: wrap; }
+  .admin-toolbar > *, .admin-main input, .admin-main select, .admin-main textarea { max-width: 100%; }
+  .admin-main .btn, .admin-header .btn { white-space: normal; height: auto; min-height: 44px; }
+  .admin-card input, .admin-search, .fld input, .fld select, .fld textarea,
+  .fit-form select, .tm-select, .veh-grid .sel, .input-box .size-input { font-size: 16px; }
+  .veh-grid .sel, .input-box .size-input { min-height: 44px; min-width: 0; }
+  .admin-card button[id*="password"] { min-width: 40px; min-height: 40px; right: 2px !important; }
+}
+@media (max-width: 560px) {
+  .hero-grid { gap: 32px; }
+  .hero-copy .hero-sub { letter-spacing: .18em; margin-bottom: 24px; }
+  .hero-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .hero-actions .btn { padding-inline: 6px; min-width: 0; font-size: 12px; gap: 5px; }
+  .hero-search, .search-page-form { margin-bottom: 12px; }
+  .filter-bar .tm-select, .filter-bar .tm-search { flex: 1 1 100%; width: 100%; }
+  .filter-bar .tm-search { padding-inline: 12px; gap: 8px; }
+  .ms-row { gap: 6px; }
+  .ms-trigger { font-size: 11px; padding-inline: 7px; letter-spacing: .01em; }
+  .product-modal-panel { padding: 16px; }
+  .admin-card { padding: 24px 18px; }
+  .admin-gate { padding: 14px; }
+  .admin-header-inner > div:last-child .btn { flex: 1 1 auto; }
+  .admin-main .admin-toolbar { gap: 8px; }
+  .admin-toolbar .admin-search { flex-basis: 100%; }
+  .da-dl { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+  .admin-main .edit-fields, .fit-form { grid-template-columns: minmax(0,1fr); }
+  .pcard-body .tm-badges { flex-wrap: wrap; }
+  .pcard-body .pcard-price { font-size: 14px; }
+}
+@media (max-width: 359px) {
+  .ms-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-actions .btn svg { display: none; }
+  .pcard-body { padding-inline: 7px; }
+  .pcard-foot .contact-btn { font-size: 11px; padding-inline: 4px; }
+}
+@media (max-height: 540px) {
+  .filter-bar, .admin-tabs { position: static; }
+  .admin-gate { padding-block: 14px; }
+  .product-modal-panel { max-height: calc(100dvh - 24px); }
+  #sw-chatbot-root .sw-chat-window { max-height: calc(100dvh - 84px); bottom: 66px; }
+}

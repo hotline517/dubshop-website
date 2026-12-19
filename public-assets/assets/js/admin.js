@@ -5,7 +5,7 @@
 // reported as saved unless the server confirmed it.
 // ============================================================
 
-const ADMIN_API_BASE = window.SILVERWIND_API_BASE || (window.adminAuthConfig && window.adminAuthConfig.apiBaseUrl) || 'https://silverwind-website.onrender.com';
+const ADMIN_API_BASE = window.SILVERWIND_API_BASE || (window.adminAuthConfig && window.adminAuthConfig.apiBaseUrl) || window.location.origin;
 
 // tab name -> catalog kind on the server
 const KIND = { tires: 'tire', mags: 'mag', fourxfour: 'fourxfour' };

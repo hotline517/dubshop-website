@@ -7,7 +7,7 @@
 // ============================================================
 
 const DB = (() => {
-  const API_BASE = window.SILVERWIND_API_BASE || 'https://silverwind-website.onrender.com';
+  const API_BASE = window.SILVERWIND_API_BASE || window.location.origin;
 
   const SETTING_DEFAULTS = {
     contact_mobile: '0916-XXX-XXXX',

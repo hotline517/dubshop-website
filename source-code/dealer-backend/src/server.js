@@ -19,7 +19,7 @@ import { requireAdminHeader } from './middleware/csrf.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const SITE_ROOT = path.join(__dirname, '../../');
+const SITE_ROOT = process.env.SITE_ROOT || path.join(__dirname, '../../');
 
 const app = express();
 app.set('trust proxy', 1);
@@ -95,4 +95,4 @@ app.use((err, req, res, next) => {
 });
 
 const port = process.env.PORT || 4100;
-app.listen(port, () => console.log(`dubshop backend listening on :${port}`));
+app.listen(port, process.env.BIND_HOST, () => console.log(`dubshop backend listening on :${port}`));
